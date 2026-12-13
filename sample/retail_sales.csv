@@ -1,0 +1,1323 @@
+Order ID,Date,City,Category,Product,Channel,Units,Revenue,Profit
+ORD-10001,2025-01-01,Delhi,Beauty,Serum,Online,1,759,119
+ORD-10002,2025-01-02,Jaipur,Books,Hardcover,Online,1,759,230
+ORD-10003,2025-01-02,Jaipur,Books,Paperback,Online,3,1422,327
+ORD-10004,2025-01-02,Pune,Beauty,Perfume,Online,1,1349,437
+ORD-10005,2025-01-02,Raipur,Beauty,Serum,Store,4,2717,814
+ORD-10006,2025-01-04,Bengaluru,Home & living,Desk lamp,Store,1,1699,255
+ORD-10007,2025-01-04,Delhi,Home & living,Wall clock,Online,1,1519,299
+ORD-10008,2025-01-04,Jaipur,Beauty,Perfume,Online,2,2548,778
+ORD-10009,2025-01-04,Mumbai,Beauty,Perfume,Store,1,1349,436
+ORD-10010,2025-01-04,Mumbai,Home & living,Desk lamp,Online,1,1444,256
+ORD-10011,2025-01-04,Raipur,Electronics,Speaker,Store,1,1999,425
+ORD-10012,2025-01-05,Bengaluru,Sports,Football,Store,1,1299,254
+ORD-10013,2025-01-05,Delhi,Electronics,Speaker,Store,1,1899,615
+ORD-10014,2025-01-05,Mumbai,Beauty,Perfume,Online,1,1349,257
+ORD-10015,2025-01-06,Delhi,Books,Paperback,Online,1,499,141
+ORD-10016,2025-01-06,Mumbai,Electronics,Headphones,Online,1,1954,353
+ORD-10017,2025-01-06,Pune,Sports,Yoga mat,Store,1,849,154
+ORD-10018,2025-01-07,Delhi,Electronics,Speaker,Store,1,1799,558
+ORD-10019,2025-01-07,Mumbai,Fashion,Sneakers,Store,1,1614,241
+ORD-10020,2025-01-08,Jaipur,Home & living,Curtains,Store,1,1399,240
+ORD-10021,2025-01-08,Mumbai,Sports,Football,Online,1,1234,179
+ORD-10022,2025-01-09,Delhi,Beauty,Perfume,Online,2,2848,518
+ORD-10023,2025-01-09,Delhi,Home & living,Curtains,Store,2,2518,672
+ORD-10024,2025-01-10,Delhi,Electronics,Speaker,Online,1,1999,478
+ORD-10025,2025-01-10,Delhi,Fashion,Jacket,Store,3,5397,1119
+ORD-10026,2025-01-11,Jaipur,Beauty,Serum,Online,1,679,107
+ORD-10027,2025-01-11,Raipur,Sports,Yoga mat,Store,1,999,303
+ORD-10028,2025-01-12,Delhi,Beauty,Perfume,Store,1,1499,478
+ORD-10029,2025-01-12,Jaipur,Sports,Football,Store,1,1169,319
+ORD-10030,2025-01-12,Raipur,Electronics,Speaker,Store,3,5697,1455
+ORD-10031,2025-01-13,Delhi,Electronics,Headphones,Online,1,1954,658
+ORD-10032,2025-01-13,Delhi,Fashion,Sneakers,Online,1,1699,312
+ORD-10033,2025-01-13,Delhi,Sports,Yoga mat,Online,3,2847,497
+ORD-10034,2025-01-13,Mumbai,Sports,Yoga mat,Online,1,849,234
+ORD-10035,2025-01-13,Raipur,Electronics,Speaker,Online,1,1999,273
+ORD-10036,2025-01-14,Pune,Beauty,Serum,Online,1,719,217
+ORD-10037,2025-01-15,Pune,Fashion,Sneakers,Online,1,1529,336
+ORD-10038,2025-01-17,Delhi,Electronics,Smartwatch,Online,4,9177,2272
+ORD-10039,2025-01-17,Raipur,Sports,Football,Online,1,1234,173
+ORD-10040,2025-01-18,Jaipur,Fashion,T-shirt,Store,1,699,124
+ORD-10041,2025-01-18,Mumbai,Fashion,Sneakers,Store,1,1444,284
+ORD-10042,2025-01-18,Pune,Electronics,Speaker,Store,3,5997,2021
+ORD-10043,2025-01-18,Pune,Home & living,Curtains,Online,1,1189,351
+ORD-10044,2025-01-19,Jaipur,Books,Hardcover,Store,1,719,243
+ORD-10045,2025-01-19,Jaipur,Sports,Yoga mat,Online,1,949,240
+ORD-10046,2025-01-19,Pune,Beauty,Perfume,Store,1,1274,240
+ORD-10047,2025-01-19,Raipur,Electronics,Headphones,Store,1,1954,593
+ORD-10048,2025-01-20,Delhi,Home & living,Wall clock,Online,2,2718,543
+ORD-10049,2025-01-20,Jaipur,Sports,Yoga mat,Online,3,2847,925
+ORD-10050,2025-01-21,Jaipur,Home & living,Wall clock,Online,1,1519,225
+ORD-10051,2025-01-21,Jaipur,Home & living,Wall clock,Store,1,1599,209
+ORD-10052,2025-01-21,Jaipur,Sports,Yoga mat,Online,1,949,118
+ORD-10053,2025-01-22,Bengaluru,Home & living,Wall clock,Store,3,4797,1402
+ORD-10054,2025-01-22,Delhi,Beauty,Perfume,Store,1,1499,446
+ORD-10055,2025-01-22,Jaipur,Electronics,Headphones,Store,1,2184,521
+ORD-10056,2025-01-23,Jaipur,Books,Hardcover,Online,3,2157,383
+ORD-10057,2025-01-23,Mumbai,Home & living,Desk lamp,Store,3,4332,1103
+ORD-10058,2025-01-24,Delhi,Home & living,Desk lamp,Online,2,2888,782
+ORD-10059,2025-01-24,Pune,Electronics,Speaker,Online,1,1699,218
+ORD-10060,2025-01-24,Pune,Sports,Football,Store,1,1234,248
+ORD-10061,2025-01-25,Bengaluru,Beauty,Serum,Online,2,1518,254
+ORD-10062,2025-01-25,Bengaluru,Home & living,Curtains,Online,1,1259,288
+ORD-10063,2025-01-25,Mumbai,Electronics,Smartwatch,Store,1,2699,376
+ORD-10064,2025-01-25,Pune,Sports,Football,Online,1,1169,185
+ORD-10065,2025-01-26,Bengaluru,Beauty,Perfume,Online,1,1274,181
+ORD-10066,2025-01-26,Mumbai,Beauty,Perfume,Store,2,2548,841
+ORD-10067,2025-01-26,Pune,Books,Hardcover,Store,1,679,160
+ORD-10068,2025-01-27,Jaipur,Books,Paperback,Store,1,424,94
+ORD-10069,2025-01-27,Raipur,Home & living,Desk lamp,Store,1,1699,547
+ORD-10070,2025-01-29,Delhi,Fashion,T-shirt,Online,4,2377,704
+ORD-10071,2025-01-30,Delhi,Electronics,Headphones,Store,1,2184,538
+ORD-10072,2025-01-30,Delhi,Electronics,Headphones,Store,3,6897,1596
+ORD-10073,2025-01-30,Jaipur,Books,Hardcover,Online,2,1358,316
+ORD-10074,2025-01-30,Mumbai,Books,Hardcover,Store,1,719,203
+ORD-10075,2025-01-31,Jaipur,Electronics,Speaker,Store,1,1899,299
+ORD-10076,2025-01-31,Mumbai,Electronics,Smartwatch,Store,3,7692,2221
+ORD-10077,2025-01-31,Mumbai,Sports,Football,Online,1,1234,371
+ORD-10078,2025-01-31,Pune,Beauty,Perfume,Online,1,1274,252
+ORD-10079,2025-01-31,Pune,Beauty,Perfume,Online,1,1424,398
+ORD-10080,2025-02-01,Jaipur,Books,Hardcover,Store,1,759,137
+ORD-10081,2025-02-01,Mumbai,Beauty,Serum,Store,1,759,149
+ORD-10082,2025-02-01,Mumbai,Fashion,T-shirt,Online,1,594,193
+ORD-10083,2025-02-01,Mumbai,Home & living,Desk lamp,Online,1,1444,413
+ORD-10084,2025-02-02,Delhi,Home & living,Wall clock,Online,2,2718,402
+ORD-10085,2025-02-02,Jaipur,Sports,Yoga mat,Online,2,1798,365
+ORD-10086,2025-02-03,Delhi,Fashion,Jacket,Store,3,5097,1313
+ORD-10087,2025-02-03,Jaipur,Sports,Yoga mat,Online,2,1798,560
+ORD-10088,2025-02-03,Pune,Fashion,T-shirt,Online,1,664,137
+ORD-10089,2025-02-04,Jaipur,Electronics,Headphones,Online,1,2184,456
+ORD-10090,2025-02-04,Pune,Sports,Football,Store,1,1234,153
+ORD-10091,2025-02-04,Raipur,Fashion,Sneakers,Online,1,1444,214
+ORD-10092,2025-02-06,Jaipur,Beauty,Serum,Store,1,759,166
+ORD-10093,2025-02-06,Jaipur,Sports,Football,Store,2,2468,778
+ORD-10094,2025-02-06,Mumbai,Electronics,Smartwatch,Online,1,2294,331
+ORD-10095,2025-02-06,Mumbai,Sports,Football,Online,1,1169,396
+ORD-10096,2025-02-06,Raipur,Sports,Football,Online,1,1234,315
+ORD-10097,2025-02-07,Delhi,Electronics,Headphones,Online,2,3908,1308
+ORD-10098,2025-02-07,Delhi,Electronics,Speaker,Online,1,1699,352
+ORD-10099,2025-02-07,Raipur,Electronics,Speaker,Store,1,1799,463
+ORD-10100,2025-02-08,Bengaluru,Sports,Football,Store,1,1104,358
+ORD-10101,2025-02-08,Jaipur,Fashion,T-shirt,Store,1,629,127
+ORD-10102,2025-02-08,Mumbai,Beauty,Perfume,Online,1,1349,276
+ORD-10103,2025-02-09,Bengaluru,Electronics,Smartwatch,Online,1,2699,578
+ORD-10104,2025-02-09,Mumbai,Electronics,Smartwatch,Store,1,2564,729
+ORD-10105,2025-02-09,Mumbai,Fashion,Jacket,Store,1,1899,602
+ORD-10106,2025-02-09,Mumbai,Home & living,Wall clock,Store,1,1599,429
+ORD-10107,2025-02-10,Delhi,Home & living,Curtains,Online,1,1329,311
+ORD-10108,2025-02-10,Raipur,Beauty,Serum,Online,4,2876,715
+ORD-10109,2025-02-11,Bengaluru,Fashion,Sneakers,Online,1,1699,565
+ORD-10110,2025-02-12,Jaipur,Electronics,Speaker,Online,1,1699,436
+ORD-10111,2025-02-12,Jaipur,Fashion,Jacket,Store,1,1899,228
+ORD-10112,2025-02-12,Pune,Fashion,T-shirt,Online,1,699,228
+ORD-10113,2025-02-14,Mumbai,Fashion,T-shirt,Online,1,629,175
+ORD-10114,2025-02-14,Raipur,Electronics,Headphones,Store,2,4368,1427
+ORD-10115,2025-02-14,Raipur,Home & living,Curtains,Store,1,1189,151
+ORD-10116,2025-02-14,Raipur,Sports,Yoga mat,Online,3,2997,750
+ORD-10117,2025-02-15,Delhi,Books,Hardcover,Store,4,3036,740
+ORD-10118,2025-02-15,Delhi,Fashion,Jacket,Online,1,1799,387
+ORD-10119,2025-02-15,Jaipur,Electronics,Headphones,Online,1,1954,635
+ORD-10120,2025-02-16,Delhi,Books,Hardcover,Online,1,759,165
+ORD-10121,2025-02-16,Delhi,Electronics,Headphones,Store,2,4138,1156
+ORD-10122,2025-02-16,Mumbai,Books,Paperback,Online,2,948,154
+ORD-10123,2025-02-16,Pune,Fashion,Jacket,Online,2,3598,1150
+ORD-10124,2025-02-17,Delhi,Books,Paperback,Store,3,1422,327
+ORD-10125,2025-02-17,Jaipur,Electronics,Headphones,Online,1,1954,382
+ORD-10126,2025-02-17,Raipur,Books,Paperback,Online,1,474,119
+ORD-10127,2025-02-18,Bengaluru,Home & living,Curtains,Online,2,2378,296
+ORD-10128,2025-02-18,Delhi,Electronics,Speaker,Online,3,5097,1111
+ORD-10129,2025-02-18,Jaipur,Electronics,Headphones,Online,1,2069,599
+ORD-10130,2025-02-18,Jaipur,Fashion,T-shirt,Online,2,1188,188
+ORD-10131,2025-02-18,Jaipur,Home & living,Wall clock,Store,2,2718,684
+ORD-10132,2025-02-18,Raipur,Beauty,Serum,Online,2,1438,345
+ORD-10133,2025-02-19,Bengaluru,Beauty,Perfume,Online,1,1274,267
+ORD-10134,2025-02-19,Pune,Fashion,T-shirt,Online,1,629,146
+ORD-10135,2025-02-20,Delhi,Sports,Football,Store,1,1234,331
+ORD-10136,2025-02-20,Pune,Beauty,Serum,Online,1,799,173
+ORD-10137,2025-02-20,Pune,Books,Paperback,Online,2,898,255
+ORD-10138,2025-02-21,Bengaluru,Fashion,Jacket,Store,3,5397,1226
+ORD-10139,2025-02-21,Bengaluru,Fashion,T-shirt,Online,1,594,133
+ORD-10140,2025-02-21,Bengaluru,Fashion,T-shirt,Store,2,1188,274
+ORD-10141,2025-02-21,Bengaluru,Home & living,Wall clock,Online,1,1359,261
+ORD-10142,2025-02-21,Delhi,Fashion,T-shirt,Online,1,594,92
+ORD-10143,2025-02-21,Jaipur,Beauty,Perfume,Online,3,4047,1186
+ORD-10144,2025-02-21,Jaipur,Home & living,Desk lamp,Online,1,1444,372
+ORD-10145,2025-02-21,Pune,Fashion,Jacket,Online,1,1999,540
+ORD-10146,2025-02-21,Pune,Home & living,Wall clock,Online,1,1439,377
+ORD-10147,2025-02-21,Pune,Sports,Football,Online,2,2468,501
+ORD-10148,2025-02-22,Bengaluru,Electronics,Speaker,Online,1,1999,398
+ORD-10149,2025-02-22,Bengaluru,Home & living,Desk lamp,Store,2,3398,927
+ORD-10150,2025-02-22,Mumbai,Home & living,Curtains,Online,1,1259,396
+ORD-10151,2025-02-22,Mumbai,Home & living,Wall clock,Store,1,1439,485
+ORD-10152,2025-02-23,Bengaluru,Sports,Football,Online,2,2338,605
+ORD-10153,2025-02-23,Jaipur,Beauty,Perfume,Online,2,2848,825
+ORD-10154,2025-02-23,Jaipur,Home & living,Curtains,Online,1,1189,207
+ORD-10155,2025-02-24,Bengaluru,Fashion,Sneakers,Online,1,1699,480
+ORD-10156,2025-02-24,Jaipur,Sports,Football,Store,1,1169,225
+ORD-10157,2025-02-25,Bengaluru,Home & living,Curtains,Online,1,1189,195
+ORD-10158,2025-02-25,Delhi,Sports,Yoga mat,Online,1,849,146
+ORD-10159,2025-02-25,Jaipur,Home & living,Wall clock,Online,1,1359,336
+ORD-10160,2025-02-25,Jaipur,Sports,Football,Store,1,1234,206
+ORD-10161,2025-02-26,Bengaluru,Home & living,Desk lamp,Online,1,1699,494
+ORD-10162,2025-02-26,Delhi,Beauty,Serum,Store,1,759,221
+ORD-10163,2025-02-26,Delhi,Sports,Football,Online,2,2598,844
+ORD-10164,2025-02-27,Bengaluru,Books,Paperback,Store,2,898,270
+ORD-10165,2025-02-27,Delhi,Fashion,T-shirt,Online,1,629,207
+ORD-10166,2025-02-27,Jaipur,Fashion,Jacket,Online,2,3998,1234
+ORD-10167,2025-02-28,Delhi,Fashion,Jacket,Store,2,3398,939
+ORD-10168,2025-02-28,Jaipur,Beauty,Perfume,Online,1,1499,231
+ORD-10169,2025-03-02,Bengaluru,Home & living,Curtains,Store,1,1189,350
+ORD-10170,2025-03-02,Bengaluru,Home & living,Curtains,Store,1,1259,283
+ORD-10171,2025-03-02,Jaipur,Fashion,T-shirt,Store,1,699,173
+ORD-10172,2025-03-02,Mumbai,Electronics,Smartwatch,Store,1,2429,639
+ORD-10173,2025-03-03,Jaipur,Home & living,Curtains,Online,1,1189,250
+ORD-10174,2025-03-03,Mumbai,Electronics,Headphones,Store,1,1954,302
+ORD-10175,2025-03-03,Pune,Books,Hardcover,Store,1,679,119
+ORD-10176,2025-03-03,Raipur,Fashion,T-shirt,Online,1,594,153
+ORD-10177,2025-03-05,Delhi,Home & living,Wall clock,Store,2,3198,799
+ORD-10178,2025-03-05,Mumbai,Books,Paperback,Store,1,474,143
+ORD-10179,2025-03-05,Mumbai,Books,Paperback,Store,1,499,109
+ORD-10180,2025-03-06,Bengaluru,Books,Paperback,Online,1,499,101
+ORD-10181,2025-03-06,Delhi,Electronics,Smartwatch,Online,1,2564,777
+ORD-10182,2025-03-06,Jaipur,Home & living,Curtains,Online,1,1259,369
+ORD-10183,2025-03-06,Mumbai,Fashion,T-shirt,Online,1,629,169
+ORD-10184,2025-03-07,Bengaluru,Sports,Yoga mat,Store,2,1798,261
+ORD-10185,2025-03-07,Jaipur,Electronics,Smartwatch,Online,1,2294,752
+ORD-10186,2025-03-07,Jaipur,Fashion,T-shirt,Store,1,699,132
+ORD-10187,2025-03-07,Mumbai,Beauty,Perfume,Online,1,1499,251
+ORD-10188,2025-03-07,Mumbai,Fashion,Jacket,Store,1,1699,328
+ORD-10189,2025-03-08,Bengaluru,Beauty,Serum,Store,1,799,254
+ORD-10190,2025-03-08,Pune,Beauty,Serum,Online,1,759,120
+ORD-10191,2025-03-10,Bengaluru,Fashion,Sneakers,Online,1,1699,369
+ORD-10192,2025-03-10,Bengaluru,Sports,Football,Online,3,3897,1061
+ORD-10193,2025-03-10,Bengaluru,Sports,Football,Store,1,1169,201
+ORD-10194,2025-03-10,Delhi,Home & living,Wall clock,Online,2,2878,537
+ORD-10195,2025-03-10,Mumbai,Fashion,Sneakers,Store,1,1444,231
+ORD-10196,2025-03-11,Delhi,Fashion,Jacket,Online,3,5397,1308
+ORD-10197,2025-03-11,Jaipur,Beauty,Serum,Online,1,799,127
+ORD-10198,2025-03-11,Jaipur,Fashion,T-shirt,Store,1,629,210
+ORD-10199,2025-03-11,Jaipur,Sports,Yoga mat,Store,1,999,233
+ORD-10200,2025-03-11,Mumbai,Electronics,Smartwatch,Online,1,2564,364
+ORD-10201,2025-03-11,Mumbai,Fashion,T-shirt,Online,1,629,191
+ORD-10202,2025-03-12,Jaipur,Books,Hardcover,Online,2,1358,417
+ORD-10203,2025-03-12,Raipur,Electronics,Smartwatch,Online,2,5128,1658
+ORD-10204,2025-03-13,Bengaluru,Beauty,Serum,Online,1,719,142
+ORD-10205,2025-03-13,Pune,Fashion,T-shirt,Online,2,1398,422
+ORD-10206,2025-03-14,Jaipur,Books,Hardcover,Store,4,3196,572
+ORD-10207,2025-03-14,Pune,Home & living,Wall clock,Online,1,1359,342
+ORD-10208,2025-03-14,Raipur,Electronics,Headphones,Online,1,2069,460
+ORD-10209,2025-03-15,Delhi,Books,Hardcover,Online,1,719,180
+ORD-10210,2025-03-15,Jaipur,Electronics,Smartwatch,Store,1,2294,590
+ORD-10211,2025-03-15,Raipur,Home & living,Curtains,Online,1,1259,333
+ORD-10212,2025-03-16,Bengaluru,Fashion,Jacket,Store,1,1799,501
+ORD-10213,2025-03-16,Bengaluru,Fashion,Sneakers,Store,1,1699,452
+ORD-10214,2025-03-16,Bengaluru,Home & living,Wall clock,Online,2,3198,818
+ORD-10215,2025-03-16,Mumbai,Home & living,Desk lamp,Store,1,1444,414
+ORD-10216,2025-03-17,Bengaluru,Beauty,Serum,Online,2,1358,312
+ORD-10217,2025-03-17,Delhi,Beauty,Perfume,Online,1,1424,364
+ORD-10218,2025-03-17,Pune,Fashion,Sneakers,Online,1,1699,294
+ORD-10219,2025-03-18,Jaipur,Beauty,Perfume,Store,2,2548,531
+ORD-10220,2025-03-19,Delhi,Electronics,Smartwatch,Store,2,5128,1529
+ORD-10221,2025-03-19,Delhi,Fashion,Jacket,Online,1,1899,520
+ORD-10222,2025-03-19,Jaipur,Electronics,Headphones,Online,2,4598,830
+ORD-10223,2025-03-20,Bengaluru,Fashion,T-shirt,Store,1,664,80
+ORD-10224,2025-03-20,Bengaluru,Sports,Football,Store,1,1234,360
+ORD-10225,2025-03-20,Bengaluru,Sports,Football,Store,1,1299,369
+ORD-10226,2025-03-20,Delhi,Sports,Football,Store,1,1104,240
+ORD-10227,2025-03-20,Delhi,Sports,Football,Store,1,1104,350
+ORD-10228,2025-03-21,Bengaluru,Sports,Yoga mat,Store,1,899,225
+ORD-10229,2025-03-21,Delhi,Beauty,Perfume,Store,1,1424,393
+ORD-10230,2025-03-21,Jaipur,Electronics,Smartwatch,Online,2,5128,1686
+ORD-10231,2025-03-21,Mumbai,Home & living,Curtains,Store,1,1259,282
+ORD-10232,2025-03-22,Delhi,Electronics,Speaker,Online,1,1999,241
+ORD-10233,2025-03-22,Delhi,Fashion,Jacket,Online,2,3798,1184
+ORD-10234,2025-03-22,Pune,Home & living,Curtains,Online,1,1189,328
+ORD-10235,2025-03-22,Raipur,Sports,Yoga mat,Store,2,1798,482
+ORD-10236,2025-03-23,Pune,Sports,Yoga mat,Store,1,849,261
+ORD-10237,2025-03-24,Pune,Fashion,Jacket,Online,2,3398,433
+ORD-10238,2025-03-25,Delhi,Home & living,Desk lamp,Store,1,1444,390
+ORD-10239,2025-03-26,Jaipur,Fashion,T-shirt,Online,1,594,72
+ORD-10240,2025-03-27,Pune,Books,Paperback,Online,3,1422,425
+ORD-10241,2025-03-27,Pune,Books,Paperback,Store,2,848,240
+ORD-10242,2025-03-27,Raipur,Sports,Yoga mat,Online,2,1898,297
+ORD-10243,2025-03-28,Delhi,Home & living,Wall clock,Online,1,1519,505
+ORD-10244,2025-03-28,Raipur,Electronics,Headphones,Store,2,4368,1020
+ORD-10245,2025-03-29,Delhi,Electronics,Headphones,Store,4,7817,1874
+ORD-10246,2025-03-29,Delhi,Home & living,Wall clock,Online,2,2718,594
+ORD-10247,2025-03-29,Mumbai,Electronics,Headphones,Store,1,2069,631
+ORD-10248,2025-03-29,Mumbai,Sports,Yoga mat,Store,1,949,265
+ORD-10249,2025-03-30,Jaipur,Fashion,Jacket,Store,1,1799,408
+ORD-10250,2025-03-31,Bengaluru,Books,Paperback,Store,1,474,149
+ORD-10251,2025-03-31,Pune,Home & living,Desk lamp,Store,1,1529,254
+ORD-10252,2025-04-01,Delhi,Books,Hardcover,Store,1,719,136
+ORD-10253,2025-04-01,Mumbai,Home & living,Desk lamp,Online,1,1529,351
+ORD-10254,2025-04-02,Bengaluru,Home & living,Wall clock,Online,2,2878,577
+ORD-10255,2025-04-02,Jaipur,Beauty,Serum,Store,1,759,130
+ORD-10256,2025-04-03,Delhi,Electronics,Headphones,Store,1,2299,483
+ORD-10257,2025-04-03,Jaipur,Books,Hardcover,Online,1,759,195
+ORD-10258,2025-04-03,Pune,Electronics,Smartwatch,Store,1,2294,501
+ORD-10259,2025-04-03,Pune,Electronics,Speaker,Online,1,1899,493
+ORD-10260,2025-04-03,Raipur,Home & living,Desk lamp,Online,1,1699,528
+ORD-10261,2025-04-04,Bengaluru,Books,Paperback,Online,1,474,124
+ORD-10262,2025-04-04,Delhi,Beauty,Perfume,Online,1,1349,308
+ORD-10263,2025-04-04,Delhi,Beauty,Perfume,Store,1,1349,287
+ORD-10264,2025-04-04,Jaipur,Electronics,Headphones,Store,2,3908,580
+ORD-10265,2025-04-04,Pune,Home & living,Desk lamp,Store,1,1699,216
+ORD-10266,2025-04-05,Delhi,Beauty,Serum,Store,2,1598,380
+ORD-10267,2025-04-05,Pune,Books,Hardcover,Online,1,719,93
+ORD-10268,2025-04-06,Bengaluru,Beauty,Serum,Online,2,1598,490
+ORD-10269,2025-04-06,Delhi,Books,Hardcover,Online,2,1598,253
+ORD-10270,2025-04-07,Delhi,Electronics,Speaker,Online,1,1999,603
+ORD-10271,2025-04-07,Delhi,Sports,Football,Online,1,1299,404
+ORD-10272,2025-04-07,Mumbai,Electronics,Speaker,Online,1,1899,364
+ORD-10273,2025-04-07,Mumbai,Fashion,Jacket,Store,1,1899,298
+ORD-10274,2025-04-07,Pune,Home & living,Curtains,Online,1,1189,157
+ORD-10275,2025-04-08,Jaipur,Books,Hardcover,Online,2,1598,326
+ORD-10276,2025-04-08,Raipur,Electronics,Smartwatch,Online,3,7692,937
+ORD-10277,2025-04-09,Jaipur,Beauty,Serum,Online,1,759,166
+ORD-10278,2025-04-09,Jaipur,Sports,Football,Online,1,1234,194
+ORD-10279,2025-04-09,Raipur,Fashion,Jacket,Online,2,3998,565
+ORD-10280,2025-04-10,Mumbai,Beauty,Perfume,Online,1,1499,335
+ORD-10281,2025-04-10,Mumbai,Fashion,Jacket,Online,1,1999,573
+ORD-10282,2025-04-11,Delhi,Fashion,Jacket,Online,1,1799,462
+ORD-10283,2025-04-11,Jaipur,Fashion,T-shirt,Online,1,699,175
+ORD-10284,2025-04-11,Jaipur,Home & living,Curtains,Store,1,1259,372
+ORD-10285,2025-04-11,Pune,Books,Hardcover,Online,1,719,165
+ORD-10286,2025-04-12,Delhi,Books,Paperback,Online,2,848,251
+ORD-10287,2025-04-12,Delhi,Fashion,Sneakers,Store,1,1529,202
+ORD-10288,2025-04-12,Jaipur,Home & living,Desk lamp,Store,1,1699,359
+ORD-10289,2025-04-12,Jaipur,Sports,Football,Store,2,2468,649
+ORD-10290,2025-04-12,Mumbai,Fashion,Sneakers,Online,1,1614,532
+ORD-10291,2025-04-12,Pune,Fashion,Jacket,Store,1,1899,540
+ORD-10292,2025-04-12,Pune,Sports,Football,Store,1,1104,151
+ORD-10293,2025-04-13,Delhi,Fashion,T-shirt,Store,1,594,153
+ORD-10294,2025-04-13,Mumbai,Home & living,Curtains,Online,1,1259,164
+ORD-10295,2025-04-13,Raipur,Electronics,Speaker,Online,1,1799,433
+ORD-10296,2025-04-14,Delhi,Electronics,Headphones,Online,2,4138,1157
+ORD-10297,2025-04-14,Delhi,Home & living,Curtains,Online,1,1399,363
+ORD-10298,2025-04-14,Jaipur,Books,Hardcover,Store,2,1358,429
+ORD-10299,2025-04-14,Mumbai,Electronics,Smartwatch,Online,1,2429,399
+ORD-10300,2025-04-14,Pune,Fashion,Jacket,Store,3,5097,659
+ORD-10301,2025-04-15,Bengaluru,Home & living,Desk lamp,Online,1,1699,424
+ORD-10302,2025-04-15,Delhi,Home & living,Desk lamp,Store,1,1529,417
+ORD-10303,2025-04-15,Mumbai,Books,Paperback,Store,1,474,107
+ORD-10304,2025-04-15,Mumbai,Fashion,Sneakers,Online,2,2888,647
+ORD-10305,2025-04-16,Delhi,Home & living,Desk lamp,Store,1,1444,476
+ORD-10306,2025-04-16,Pune,Books,Hardcover,Store,2,1358,401
+ORD-10307,2025-04-17,Mumbai,Fashion,Jacket,Store,1,1799,550
+ORD-10308,2025-04-17,Mumbai,Sports,Football,Store,1,1299,274
+ORD-10309,2025-04-17,Pune,Home & living,Curtains,Store,2,2658,368
+ORD-10310,2025-04-17,Raipur,Fashion,Sneakers,Online,1,1614,462
+ORD-10311,2025-04-18,Bengaluru,Fashion,Jacket,Online,2,3598,435
+ORD-10312,2025-04-18,Delhi,Home & living,Desk lamp,Online,3,5097,1328
+ORD-10313,2025-04-18,Delhi,Sports,Football,Store,1,1234,291
+ORD-10314,2025-04-18,Jaipur,Electronics,Headphones,Online,1,1954,462
+ORD-10315,2025-04-19,Mumbai,Electronics,Smartwatch,Online,1,2294,750
+ORD-10316,2025-04-19,Mumbai,Electronics,Smartwatch,Store,1,2429,549
+ORD-10317,2025-04-20,Bengaluru,Beauty,Perfume,Store,2,2548,542
+ORD-10318,2025-04-20,Jaipur,Fashion,T-shirt,Online,1,699,206
+ORD-10319,2025-04-22,Delhi,Books,Paperback,Online,3,1347,260
+ORD-10320,2025-04-22,Jaipur,Electronics,Headphones,Store,1,2299,493
+ORD-10321,2025-04-22,Jaipur,Fashion,Sneakers,Online,1,1444,400
+ORD-10322,2025-04-22,Mumbai,Sports,Yoga mat,Online,1,949,294
+ORD-10323,2025-04-22,Raipur,Sports,Football,Store,1,1169,328
+ORD-10324,2025-04-23,Bengaluru,Home & living,Curtains,Online,1,1259,161
+ORD-10325,2025-04-23,Delhi,Home & living,Wall clock,Store,2,2718,497
+ORD-10326,2025-04-23,Jaipur,Fashion,Jacket,Store,1,1999,492
+ORD-10327,2025-04-23,Jaipur,Sports,Yoga mat,Store,1,949,218
+ORD-10328,2025-04-23,Mumbai,Sports,Football,Online,1,1234,260
+ORD-10329,2025-04-23,Raipur,Books,Hardcover,Online,1,759,119
+ORD-10330,2025-04-24,Jaipur,Sports,Football,Store,1,1234,343
+ORD-10331,2025-04-25,Mumbai,Fashion,Jacket,Online,1,1899,332
+ORD-10332,2025-04-25,Raipur,Fashion,Sneakers,Store,1,1444,374
+ORD-10333,2025-04-25,Raipur,Sports,Yoga mat,Online,1,899,277
+ORD-10334,2025-04-26,Jaipur,Fashion,Jacket,Store,1,1699,485
+ORD-10335,2025-04-26,Jaipur,Home & living,Wall clock,Online,1,1599,448
+ORD-10336,2025-04-26,Raipur,Home & living,Curtains,Online,1,1259,261
+ORD-10337,2025-04-27,Jaipur,Electronics,Headphones,Store,4,9196,1317
+ORD-10338,2025-04-27,Pune,Sports,Football,Store,1,1104,255
+ORD-10339,2025-04-28,Delhi,Fashion,Sneakers,Online,1,1529,391
+ORD-10340,2025-04-28,Mumbai,Books,Hardcover,Online,2,1358,339
+ORD-10341,2025-04-28,Pune,Fashion,T-shirt,Online,2,1328,258
+ORD-10342,2025-04-28,Raipur,Electronics,Speaker,Online,2,3798,570
+ORD-10343,2025-04-29,Bengaluru,Books,Paperback,Store,2,848,216
+ORD-10344,2025-04-29,Delhi,Electronics,Speaker,Store,2,3398,634
+ORD-10345,2025-04-29,Delhi,Fashion,T-shirt,Store,1,594,165
+ORD-10346,2025-04-29,Jaipur,Electronics,Headphones,Store,1,2184,311
+ORD-10347,2025-04-29,Mumbai,Beauty,Perfume,Online,2,2698,740
+ORD-10348,2025-04-29,Mumbai,Electronics,Speaker,Online,1,1799,587
+ORD-10349,2025-04-30,Bengaluru,Books,Hardcover,Online,1,799,244
+ORD-10350,2025-04-30,Bengaluru,Fashion,Sneakers,Store,1,1699,477
+ORD-10351,2025-04-30,Delhi,Beauty,Serum,Online,4,3196,827
+ORD-10352,2025-04-30,Jaipur,Home & living,Wall clock,Online,2,3198,640
+ORD-10353,2025-04-30,Jaipur,Sports,Football,Online,3,3312,558
+ORD-10354,2025-04-30,Mumbai,Sports,Yoga mat,Store,1,899,267
+ORD-10355,2025-05-02,Delhi,Beauty,Perfume,Online,1,1499,205
+ORD-10356,2025-05-02,Jaipur,Fashion,T-shirt,Store,1,629,157
+ORD-10357,2025-05-04,Delhi,Beauty,Serum,Online,1,679,91
+ORD-10358,2025-05-04,Delhi,Beauty,Serum,Online,2,1358,320
+ORD-10359,2025-05-04,Delhi,Fashion,Sneakers,Store,1,1699,495
+ORD-10360,2025-05-05,Jaipur,Beauty,Serum,Store,2,1438,339
+ORD-10361,2025-05-06,Bengaluru,Home & living,Curtains,Store,1,1259,290
+ORD-10362,2025-05-06,Bengaluru,Sports,Yoga mat,Online,1,899,220
+ORD-10363,2025-05-07,Jaipur,Beauty,Perfume,Online,2,2848,858
+ORD-10364,2025-05-07,Jaipur,Fashion,Sneakers,Store,1,1614,236
+ORD-10365,2025-05-07,Mumbai,Books,Hardcover,Online,1,679,138
+ORD-10366,2025-05-07,Pune,Electronics,Speaker,Online,2,3998,876
+ORD-10367,2025-05-07,Pune,Sports,Yoga mat,Store,1,949,282
+ORD-10368,2025-05-07,Raipur,Fashion,T-shirt,Online,2,1328,443
+ORD-10369,2025-05-08,Jaipur,Electronics,Speaker,Online,2,3798,799
+ORD-10370,2025-05-09,Delhi,Beauty,Perfume,Online,1,1499,307
+ORD-10371,2025-05-09,Delhi,Fashion,T-shirt,Online,1,629,212
+ORD-10372,2025-05-09,Pune,Home & living,Curtains,Online,3,3987,568
+ORD-10373,2025-05-10,Bengaluru,Books,Paperback,Store,1,474,145
+ORD-10374,2025-05-10,Jaipur,Books,Hardcover,Online,2,1598,249
+ORD-10375,2025-05-10,Raipur,Sports,Football,Store,1,1169,328
+ORD-10376,2025-05-11,Jaipur,Beauty,Serum,Store,2,1518,389
+ORD-10377,2025-05-11,Jaipur,Fashion,Jacket,Store,1,1999,370
+ORD-10378,2025-05-11,Jaipur,Home & living,Curtains,Online,1,1259,152
+ORD-10379,2025-05-11,Raipur,Home & living,Curtains,Online,1,1329,329
+ORD-10380,2025-05-12,Delhi,Beauty,Serum,Online,2,1598,498
+ORD-10381,2025-05-12,Delhi,Fashion,T-shirt,Online,1,629,106
+ORD-10382,2025-05-12,Jaipur,Electronics,Speaker,Store,1,1799,268
+ORD-10383,2025-05-12,Jaipur,Sports,Yoga mat,Store,1,999,233
+ORD-10384,2025-05-12,Raipur,Books,Hardcover,Online,1,719,240
+ORD-10385,2025-05-12,Raipur,Electronics,Smartwatch,Online,2,4588,1119
+ORD-10386,2025-05-12,Raipur,Fashion,T-shirt,Online,3,1992,444
+ORD-10387,2025-05-13,Mumbai,Electronics,Headphones,Store,2,3908,677
+ORD-10388,2025-05-13,Pune,Electronics,Smartwatch,Store,2,5398,1031
+ORD-10389,2025-05-14,Bengaluru,Books,Paperback,Online,3,1422,202
+ORD-10390,2025-05-14,Delhi,Fashion,Sneakers,Online,2,3228,440
+ORD-10391,2025-05-14,Delhi,Fashion,T-shirt,Store,1,629,114
+ORD-10392,2025-05-14,Jaipur,Electronics,Headphones,Online,1,2299,577
+ORD-10393,2025-05-14,Jaipur,Fashion,Sneakers,Store,2,3228,799
+ORD-10394,2025-05-14,Mumbai,Electronics,Smartwatch,Online,2,5128,623
+ORD-10395,2025-05-14,Mumbai,Electronics,Speaker,Store,1,1899,310
+ORD-10396,2025-05-14,Raipur,Beauty,Serum,Store,1,759,218
+ORD-10397,2025-05-15,Mumbai,Beauty,Perfume,Store,1,1274,163
+ORD-10398,2025-05-15,Pune,Electronics,Headphones,Online,3,6897,1534
+ORD-10399,2025-05-15,Raipur,Electronics,Smartwatch,Online,1,2294,475
+ORD-10400,2025-05-15,Raipur,Home & living,Curtains,Store,1,1189,291
+ORD-10401,2025-05-16,Mumbai,Electronics,Headphones,Online,3,6552,936
+ORD-10402,2025-05-16,Mumbai,Electronics,Smartwatch,Store,2,5128,1708
+ORD-10403,2025-05-16,Mumbai,Sports,Yoga mat,Store,1,899,281
+ORD-10404,2025-05-17,Delhi,Beauty,Perfume,Online,2,2698,404
+ORD-10405,2025-05-17,Delhi,Home & living,Wall clock,Store,1,1519,186
+ORD-10406,2025-05-17,Jaipur,Sports,Yoga mat,Online,3,2997,413
+ORD-10407,2025-05-17,Mumbai,Beauty,Serum,Online,1,679,184
+ORD-10408,2025-05-17,Mumbai,Fashion,T-shirt,Store,1,629,119
+ORD-10409,2025-05-18,Mumbai,Books,Paperback,Store,1,424,138
+ORD-10410,2025-05-18,Mumbai,Electronics,Speaker,Store,2,3398,886
+ORD-10411,2025-05-18,Pune,Fashion,Sneakers,Store,1,1444,477
+ORD-10412,2025-05-19,Pune,Fashion,Jacket,Online,1,1899,608
+ORD-10413,2025-05-20,Delhi,Electronics,Smartwatch,Online,2,4858,1201
+ORD-10414,2025-05-20,Jaipur,Beauty,Serum,Store,1,719,189
+ORD-10415,2025-05-20,Jaipur,Electronics,Headphones,Online,2,4598,703
+ORD-10416,2025-05-20,Mumbai,Home & living,Wall clock,Online,4,6076,1226
+ORD-10417,2025-05-21,Bengaluru,Fashion,T-shirt,Online,4,2796,618
+ORD-10418,2025-05-21,Delhi,Home & living,Desk lamp,Online,2,2888,936
+ORD-10419,2025-05-21,Jaipur,Electronics,Smartwatch,Online,1,2564,828
+ORD-10420,2025-05-21,Jaipur,Electronics,Smartwatch,Store,1,2699,589
+ORD-10421,2025-05-21,Mumbai,Home & living,Wall clock,Store,1,1599,293
+ORD-10422,2025-05-21,Raipur,Beauty,Perfume,Online,2,2698,685
+ORD-10423,2025-05-22,Raipur,Fashion,Jacket,Store,2,3798,592
+ORD-10424,2025-05-23,Delhi,Beauty,Perfume,Store,1,1499,446
+ORD-10425,2025-05-24,Delhi,Electronics,Headphones,Store,1,2299,299
+ORD-10426,2025-05-24,Jaipur,Fashion,Sneakers,Online,1,1699,222
+ORD-10427,2025-05-24,Jaipur,Fashion,Sneakers,Store,2,3398,704
+ORD-10428,2025-05-24,Jaipur,Home & living,Desk lamp,Store,1,1529,320
+ORD-10429,2025-05-24,Jaipur,Home & living,Wall clock,Online,1,1519,450
+ORD-10430,2025-05-24,Raipur,Fashion,T-shirt,Store,2,1398,447
+ORD-10431,2025-05-25,Bengaluru,Beauty,Perfume,Store,1,1424,265
+ORD-10432,2025-05-25,Delhi,Fashion,T-shirt,Online,1,664,143
+ORD-10433,2025-05-25,Raipur,Books,Hardcover,Online,2,1598,438
+ORD-10434,2025-05-26,Bengaluru,Electronics,Headphones,Store,2,3908,1151
+ORD-10435,2025-05-26,Bengaluru,Home & living,Desk lamp,Online,2,3398,942
+ORD-10436,2025-05-26,Delhi,Fashion,T-shirt,Store,4,2516,813
+ORD-10437,2025-05-26,Delhi,Home & living,Desk lamp,Store,3,4332,843
+ORD-10438,2025-05-27,Delhi,Home & living,Desk lamp,Online,1,1529,275
+ORD-10439,2025-05-27,Mumbai,Electronics,Headphones,Online,1,2184,566
+ORD-10440,2025-05-27,Mumbai,Fashion,T-shirt,Store,3,1992,293
+ORD-10441,2025-05-27,Pune,Sports,Football,Store,2,2208,398
+ORD-10442,2025-05-28,Bengaluru,Books,Paperback,Online,2,998,252
+ORD-10443,2025-05-28,Delhi,Home & living,Desk lamp,Store,1,1444,427
+ORD-10444,2025-05-28,Mumbai,Beauty,Perfume,Store,3,4272,1308
+ORD-10445,2025-05-29,Bengaluru,Electronics,Smartwatch,Store,3,6882,1701
+ORD-10446,2025-05-30,Delhi,Fashion,Jacket,Online,1,1799,458
+ORD-10447,2025-05-30,Pune,Home & living,Wall clock,Store,1,1359,434
+ORD-10448,2025-05-31,Delhi,Fashion,Jacket,Store,1,1699,449
+ORD-10449,2025-05-31,Delhi,Sports,Yoga mat,Store,1,849,128
+ORD-10450,2025-05-31,Jaipur,Fashion,T-shirt,Online,2,1188,285
+ORD-10451,2025-05-31,Mumbai,Fashion,Sneakers,Store,1,1444,247
+ORD-10452,2025-05-31,Raipur,Electronics,Headphones,Store,1,1954,551
+ORD-10453,2025-06-01,Delhi,Beauty,Serum,Store,3,2277,543
+ORD-10454,2025-06-01,Delhi,Fashion,Jacket,Store,1,1999,296
+ORD-10455,2025-06-01,Jaipur,Beauty,Perfume,Store,1,1349,230
+ORD-10456,2025-06-01,Mumbai,Beauty,Serum,Online,1,719,139
+ORD-10457,2025-06-01,Raipur,Fashion,T-shirt,Online,4,2516,618
+ORD-10458,2025-06-02,Mumbai,Electronics,Headphones,Online,1,2069,694
+ORD-10459,2025-06-02,Mumbai,Sports,Football,Online,1,1234,380
+ORD-10460,2025-06-02,Raipur,Sports,Football,Store,2,2468,803
+ORD-10461,2025-06-03,Jaipur,Beauty,Perfume,Store,3,4497,1355
+ORD-10462,2025-06-03,Jaipur,Fashion,Jacket,Online,1,1899,439
+ORD-10463,2025-06-03,Mumbai,Electronics,Headphones,Store,1,2069,337
+ORD-10464,2025-06-03,Pune,Beauty,Serum,Online,1,719,238
+ORD-10465,2025-06-04,Bengaluru,Electronics,Speaker,Online,2,3798,947
+ORD-10466,2025-06-04,Jaipur,Electronics,Headphones,Online,1,2299,433
+ORD-10467,2025-06-04,Jaipur,Fashion,T-shirt,Store,2,1398,460
+ORD-10468,2025-06-04,Jaipur,Sports,Football,Online,1,1169,170
+ORD-10469,2025-06-04,Mumbai,Electronics,Smartwatch,Online,1,2699,546
+ORD-10470,2025-06-04,Pune,Electronics,Smartwatch,Store,1,2294,377
+ORD-10471,2025-06-05,Bengaluru,Electronics,Smartwatch,Store,1,2564,828
+ORD-10472,2025-06-05,Bengaluru,Home & living,Wall clock,Online,1,1359,309
+ORD-10473,2025-06-05,Pune,Home & living,Curtains,Store,1,1399,318
+ORD-10474,2025-06-06,Bengaluru,Sports,Football,Online,1,1169,287
+ORD-10475,2025-06-06,Jaipur,Books,Hardcover,Online,2,1438,479
+ORD-10476,2025-06-06,Jaipur,Books,Hardcover,Store,2,1438,240
+ORD-10477,2025-06-06,Mumbai,Fashion,Sneakers,Store,2,2888,357
+ORD-10478,2025-06-06,Pune,Home & living,Desk lamp,Online,1,1529,391
+ORD-10479,2025-06-06,Pune,Home & living,Wall clock,Store,1,1519,210
+ORD-10480,2025-06-07,Delhi,Beauty,Perfume,Online,1,1349,411
+ORD-10481,2025-06-07,Delhi,Books,Hardcover,Online,1,679,158
+ORD-10482,2025-06-07,Mumbai,Beauty,Serum,Store,1,679,213
+ORD-10483,2025-06-07,Mumbai,Fashion,Jacket,Store,1,1699,330
+ORD-10484,2025-06-07,Pune,Home & living,Desk lamp,Store,1,1699,506
+ORD-10485,2025-06-07,Raipur,Electronics,Speaker,Online,1,1799,499
+ORD-10486,2025-06-08,Pune,Beauty,Serum,Online,1,719,108
+ORD-10487,2025-06-08,Raipur,Beauty,Serum,Store,1,799,262
+ORD-10488,2025-06-09,Bengaluru,Electronics,Speaker,Online,1,1799,485
+ORD-10489,2025-06-09,Jaipur,Electronics,Headphones,Online,2,4598,1137
+ORD-10490,2025-06-09,Jaipur,Fashion,Jacket,Online,1,1799,513
+ORD-10491,2025-06-09,Pune,Beauty,Serum,Online,1,719,221
+ORD-10492,2025-06-09,Pune,Fashion,Jacket,Store,1,1799,377
+ORD-10493,2025-06-09,Pune,Fashion,T-shirt,Online,1,664,88
+ORD-10494,2025-06-09,Pune,Sports,Football,Online,1,1299,304
+ORD-10495,2025-06-09,Raipur,Electronics,Smartwatch,Store,1,2564,592
+ORD-10496,2025-06-10,Bengaluru,Electronics,Headphones,Store,1,2069,562
+ORD-10497,2025-06-10,Jaipur,Electronics,Headphones,Online,2,4368,1329
+ORD-10498,2025-06-10,Jaipur,Home & living,Curtains,Store,1,1399,425
+ORD-10499,2025-06-10,Mumbai,Fashion,T-shirt,Online,2,1328,374
+ORD-10500,2025-06-12,Jaipur,Fashion,Jacket,Store,1,1999,508
+ORD-10501,2025-06-12,Jaipur,Home & living,Curtains,Store,1,1399,465
+ORD-10502,2025-06-12,Jaipur,Home & living,Desk lamp,Online,2,2888,858
+ORD-10503,2025-06-12,Pune,Electronics,Smartwatch,Online,1,2429,568
+ORD-10504,2025-06-12,Pune,Home & living,Desk lamp,Online,3,5097,1604
+ORD-10505,2025-06-13,Delhi,Electronics,Headphones,Store,1,2069,559
+ORD-10506,2025-06-13,Pune,Home & living,Curtains,Online,1,1259,342
+ORD-10507,2025-06-13,Raipur,Electronics,Headphones,Store,1,2299,510
+ORD-10508,2025-06-14,Bengaluru,Fashion,Sneakers,Store,2,3058,874
+ORD-10509,2025-06-14,Mumbai,Home & living,Wall clock,Online,2,3198,1061
+ORD-10510,2025-06-15,Bengaluru,Sports,Yoga mat,Online,1,849,227
+ORD-10511,2025-06-15,Delhi,Beauty,Serum,Store,1,679,203
+ORD-10512,2025-06-15,Delhi,Books,Paperback,Online,1,424,117
+ORD-10513,2025-06-15,Delhi,Sports,Yoga mat,Store,2,1798,360
+ORD-10514,2025-06-15,Jaipur,Beauty,Perfume,Store,1,1499,393
+ORD-10515,2025-06-15,Jaipur,Fashion,T-shirt,Online,1,664,134
+ORD-10516,2025-06-15,Jaipur,Sports,Yoga mat,Online,1,999,321
+ORD-10517,2025-06-15,Mumbai,Sports,Yoga mat,Online,2,1998,541
+ORD-10518,2025-06-15,Raipur,Beauty,Serum,Store,1,759,175
+ORD-10519,2025-06-16,Bengaluru,Books,Hardcover,Online,2,1358,256
+ORD-10520,2025-06-16,Bengaluru,Electronics,Speaker,Store,1,1999,666
+ORD-10521,2025-06-16,Delhi,Fashion,Jacket,Online,1,1899,538
+ORD-10522,2025-06-16,Jaipur,Books,Hardcover,Store,1,799,261
+ORD-10523,2025-06-16,Jaipur,Home & living,Desk lamp,Online,2,3058,474
+ORD-10524,2025-06-16,Mumbai,Fashion,Sneakers,Online,1,1699,489
+ORD-10525,2025-06-16,Mumbai,Home & living,Curtains,Store,1,1399,200
+ORD-10526,2025-06-16,Pune,Beauty,Perfume,Online,2,2698,598
+ORD-10527,2025-06-17,Bengaluru,Home & living,Desk lamp,Store,2,3058,1031
+ORD-10528,2025-06-17,Delhi,Home & living,Curtains,Store,1,1329,431
+ORD-10529,2025-06-17,Jaipur,Electronics,Headphones,Online,3,5862,1910
+ORD-10530,2025-06-17,Pune,Books,Paperback,Store,2,898,256
+ORD-10531,2025-06-18,Bengaluru,Beauty,Serum,Online,1,759,213
+ORD-10532,2025-06-18,Delhi,Books,Paperback,Online,1,474,151
+ORD-10533,2025-06-18,Jaipur,Electronics,Headphones,Online,2,3908,604
+ORD-10534,2025-06-18,Jaipur,Home & living,Desk lamp,Online,1,1614,339
+ORD-10535,2025-06-18,Mumbai,Books,Paperback,Store,1,474,79
+ORD-10536,2025-06-18,Pune,Electronics,Speaker,Store,1,1699,343
+ORD-10537,2025-06-19,Mumbai,Books,Hardcover,Store,1,719,175
+ORD-10538,2025-06-20,Bengaluru,Home & living,Wall clock,Online,1,1599,200
+ORD-10539,2025-06-20,Jaipur,Fashion,T-shirt,Online,2,1328,192
+ORD-10540,2025-06-20,Jaipur,Sports,Football,Store,2,2208,625
+ORD-10541,2025-06-21,Delhi,Sports,Football,Store,2,2598,853
+ORD-10542,2025-06-21,Jaipur,Home & living,Desk lamp,Online,2,2888,763
+ORD-10543,2025-06-21,Jaipur,Sports,Football,Online,4,4936,712
+ORD-10544,2025-06-22,Bengaluru,Beauty,Serum,Store,2,1358,436
+ORD-10545,2025-06-22,Mumbai,Electronics,Speaker,Store,3,5397,1277
+ORD-10546,2025-06-23,Delhi,Home & living,Wall clock,Online,1,1519,515
+ORD-10547,2025-06-24,Bengaluru,Beauty,Perfume,Online,1,1349,320
+ORD-10548,2025-06-24,Jaipur,Home & living,Desk lamp,Store,2,3228,555
+ORD-10549,2025-06-24,Jaipur,Home & living,Wall clock,Online,2,3038,757
+ORD-10550,2025-06-24,Mumbai,Beauty,Serum,Store,1,799,212
+ORD-10551,2025-06-24,Mumbai,Electronics,Speaker,Store,1,1999,324
+ORD-10552,2025-06-24,Mumbai,Home & living,Desk lamp,Online,1,1699,226
+ORD-10553,2025-06-24,Mumbai,Sports,Yoga mat,Online,2,1998,272
+ORD-10554,2025-06-24,Pune,Beauty,Perfume,Online,1,1274,406
+ORD-10555,2025-06-24,Pune,Sports,Yoga mat,Online,2,1798,496
+ORD-10556,2025-06-24,Raipur,Electronics,Speaker,Store,1,1699,246
+ORD-10557,2025-06-25,Delhi,Electronics,Smartwatch,Store,1,2429,735
+ORD-10558,2025-06-25,Delhi,Electronics,Speaker,Store,1,1999,643
+ORD-10559,2025-06-25,Jaipur,Books,Paperback,Store,1,474,121
+ORD-10560,2025-06-25,Jaipur,Home & living,Wall clock,Online,2,3198,1028
+ORD-10561,2025-06-25,Mumbai,Beauty,Serum,Online,2,1598,296
+ORD-10562,2025-06-26,Mumbai,Books,Hardcover,Online,2,1518,384
+ORD-10563,2025-06-26,Mumbai,Fashion,Sneakers,Store,2,3398,864
+ORD-10564,2025-06-26,Mumbai,Fashion,T-shirt,Online,1,629,208
+ORD-10565,2025-06-26,Raipur,Electronics,Speaker,Store,1,1899,320
+ORD-10566,2025-06-27,Bengaluru,Sports,Football,Online,1,1104,352
+ORD-10567,2025-06-27,Delhi,Electronics,Smartwatch,Online,1,2699,428
+ORD-10568,2025-06-27,Delhi,Fashion,Sneakers,Store,3,5097,750
+ORD-10569,2025-06-27,Mumbai,Beauty,Perfume,Store,1,1274,354
+ORD-10570,2025-06-27,Mumbai,Beauty,Serum,Online,2,1598,385
+ORD-10571,2025-06-27,Raipur,Beauty,Serum,Online,1,759,229
+ORD-10572,2025-06-28,Jaipur,Sports,Yoga mat,Online,2,1898,570
+ORD-10573,2025-06-28,Mumbai,Fashion,Sneakers,Store,1,1529,432
+ORD-10574,2025-06-29,Delhi,Home & living,Wall clock,Online,1,1359,460
+ORD-10575,2025-06-29,Jaipur,Electronics,Headphones,Online,2,4598,635
+ORD-10576,2025-06-29,Jaipur,Electronics,Speaker,Online,2,3998,671
+ORD-10577,2025-06-29,Pune,Sports,Yoga mat,Online,2,1898,312
+ORD-10578,2025-06-30,Delhi,Electronics,Headphones,Online,1,2069,312
+ORD-10579,2025-06-30,Jaipur,Home & living,Curtains,Online,2,2518,606
+ORD-10580,2025-06-30,Mumbai,Books,Paperback,Online,1,474,155
+ORD-10581,2025-06-30,Mumbai,Fashion,Jacket,Store,1,1899,611
+ORD-10582,2025-07-01,Jaipur,Books,Paperback,Store,2,848,209
+ORD-10583,2025-07-01,Jaipur,Electronics,Smartwatch,Store,2,4858,791
+ORD-10584,2025-07-01,Pune,Home & living,Desk lamp,Online,1,1699,359
+ORD-10585,2025-07-01,Pune,Home & living,Desk lamp,Online,1,1699,500
+ORD-10586,2025-07-01,Pune,Sports,Yoga mat,Store,1,849,173
+ORD-10587,2025-07-03,Delhi,Books,Paperback,Store,1,424,90
+ORD-10588,2025-07-03,Delhi,Sports,Yoga mat,Store,1,899,185
+ORD-10589,2025-07-03,Mumbai,Beauty,Serum,Store,1,679,86
+ORD-10590,2025-07-03,Pune,Sports,Football,Store,3,3897,733
+ORD-10591,2025-07-04,Bengaluru,Fashion,Sneakers,Store,1,1444,463
+ORD-10592,2025-07-04,Delhi,Home & living,Wall clock,Online,1,1519,431
+ORD-10593,2025-07-04,Mumbai,Books,Paperback,Online,2,998,224
+ORD-10594,2025-07-04,Pune,Electronics,Speaker,Store,3,5997,1187
+ORD-10595,2025-07-04,Pune,Home & living,Wall clock,Online,3,4317,1462
+ORD-10596,2025-07-05,Delhi,Fashion,Jacket,Online,1,1699,537
+ORD-10597,2025-07-05,Mumbai,Fashion,Jacket,Store,3,5697,1107
+ORD-10598,2025-07-06,Delhi,Fashion,Sneakers,Online,1,1699,297
+ORD-10599,2025-07-06,Jaipur,Electronics,Headphones,Online,4,8736,1827
+ORD-10600,2025-07-07,Bengaluru,Home & living,Desk lamp,Online,2,3228,566
+ORD-10601,2025-07-07,Delhi,Electronics,Smartwatch,Online,2,4588,1469
+ORD-10602,2025-07-07,Delhi,Fashion,T-shirt,Store,1,664,214
+ORD-10603,2025-07-07,Jaipur,Sports,Yoga mat,Store,1,999,189
+ORD-10604,2025-07-07,Mumbai,Beauty,Perfume,Store,1,1499,363
+ORD-10605,2025-07-07,Pune,Electronics,Smartwatch,Store,3,6882,1407
+ORD-10606,2025-07-08,Bengaluru,Books,Paperback,Online,2,848,189
+ORD-10607,2025-07-08,Bengaluru,Fashion,Sneakers,Online,1,1529,313
+ORD-10608,2025-07-08,Delhi,Electronics,Smartwatch,Online,1,2429,441
+ORD-10609,2025-07-08,Jaipur,Books,Hardcover,Online,1,679,97
+ORD-10610,2025-07-08,Pune,Beauty,Perfume,Store,1,1499,193
+ORD-10611,2025-07-08,Raipur,Fashion,T-shirt,Store,2,1188,377
+ORD-10612,2025-07-09,Delhi,Beauty,Serum,Online,1,759,109
+ORD-10613,2025-07-10,Delhi,Sports,Football,Online,1,1234,417
+ORD-10614,2025-07-10,Mumbai,Home & living,Desk lamp,Store,1,1529,217
+ORD-10615,2025-07-10,Pune,Beauty,Serum,Store,1,759,224
+ORD-10616,2025-07-11,Bengaluru,Home & living,Desk lamp,Store,1,1444,329
+ORD-10617,2025-07-11,Delhi,Electronics,Smartwatch,Online,1,2294,710
+ORD-10618,2025-07-11,Jaipur,Electronics,Smartwatch,Store,3,7692,1530
+ORD-10619,2025-07-11,Jaipur,Sports,Yoga mat,Store,3,2997,653
+ORD-10620,2025-07-12,Jaipur,Sports,Yoga mat,Online,1,899,293
+ORD-10621,2025-07-12,Mumbai,Sports,Football,Online,1,1234,163
+ORD-10622,2025-07-12,Raipur,Books,Hardcover,Online,1,719,100
+ORD-10623,2025-07-12,Raipur,Fashion,Sneakers,Online,1,1444,269
+ORD-10624,2025-07-13,Delhi,Books,Paperback,Online,1,499,103
+ORD-10625,2025-07-13,Pune,Fashion,Jacket,Online,1,1899,575
+ORD-10626,2025-07-13,Raipur,Fashion,T-shirt,Online,2,1188,146
+ORD-10627,2025-07-14,Bengaluru,Fashion,Jacket,Online,1,1999,323
+ORD-10628,2025-07-14,Mumbai,Beauty,Serum,Online,1,679,189
+ORD-10629,2025-07-14,Mumbai,Books,Paperback,Store,1,424,56
+ORD-10630,2025-07-14,Mumbai,Home & living,Wall clock,Store,2,3038,702
+ORD-10631,2025-07-15,Mumbai,Beauty,Perfume,Online,1,1424,306
+ORD-10632,2025-07-16,Bengaluru,Sports,Yoga mat,Store,1,849,225
+ORD-10633,2025-07-16,Delhi,Fashion,T-shirt,Online,1,594,162
+ORD-10634,2025-07-16,Jaipur,Electronics,Speaker,Store,1,1799,584
+ORD-10635,2025-07-16,Mumbai,Home & living,Wall clock,Online,2,3198,969
+ORD-10636,2025-07-16,Pune,Home & living,Curtains,Online,1,1189,384
+ORD-10637,2025-07-17,Delhi,Beauty,Perfume,Online,1,1424,194
+ORD-10638,2025-07-17,Pune,Fashion,T-shirt,Store,2,1258,257
+ORD-10639,2025-07-18,Pune,Electronics,Smartwatch,Online,2,5398,1550
+ORD-10640,2025-07-18,Pune,Fashion,Jacket,Online,1,1799,550
+ORD-10641,2025-07-18,Raipur,Fashion,Jacket,Online,1,1999,311
+ORD-10642,2025-07-19,Jaipur,Home & living,Wall clock,Online,1,1439,408
+ORD-10643,2025-07-20,Bengaluru,Fashion,Jacket,Online,3,5997,1774
+ORD-10644,2025-07-20,Bengaluru,Sports,Yoga mat,Online,2,1798,585
+ORD-10645,2025-07-20,Delhi,Beauty,Serum,Store,2,1438,386
+ORD-10646,2025-07-20,Jaipur,Home & living,Desk lamp,Store,3,5097,1371
+ORD-10647,2025-07-21,Bengaluru,Beauty,Serum,Online,1,759,239
+ORD-10648,2025-07-21,Delhi,Books,Paperback,Store,1,499,119
+ORD-10649,2025-07-23,Jaipur,Beauty,Serum,Store,1,679,102
+ORD-10650,2025-07-25,Bengaluru,Electronics,Speaker,Online,3,5097,1319
+ORD-10651,2025-07-25,Jaipur,Sports,Yoga mat,Store,2,1898,505
+ORD-10652,2025-07-25,Raipur,Electronics,Speaker,Store,1,1699,454
+ORD-10653,2025-07-26,Jaipur,Sports,Yoga mat,Store,1,849,213
+ORD-10654,2025-07-26,Raipur,Sports,Football,Store,1,1169,384
+ORD-10655,2025-07-27,Jaipur,Beauty,Perfume,Store,1,1499,302
+ORD-10656,2025-07-27,Mumbai,Beauty,Perfume,Online,1,1499,187
+ORD-10657,2025-07-27,Mumbai,Electronics,Headphones,Online,1,1954,235
+ORD-10658,2025-07-27,Raipur,Electronics,Headphones,Store,1,2069,641
+ORD-10659,2025-07-28,Bengaluru,Beauty,Serum,Online,1,759,255
+ORD-10660,2025-07-28,Bengaluru,Home & living,Wall clock,Online,1,1359,279
+ORD-10661,2025-07-28,Bengaluru,Home & living,Wall clock,Store,2,3038,996
+ORD-10662,2025-07-28,Delhi,Electronics,Smartwatch,Online,1,2429,431
+ORD-10663,2025-07-28,Mumbai,Beauty,Perfume,Online,1,1499,400
+ORD-10664,2025-07-28,Mumbai,Fashion,Jacket,Store,1,1999,641
+ORD-10665,2025-07-28,Mumbai,Home & living,Curtains,Store,1,1259,173
+ORD-10666,2025-07-28,Pune,Home & living,Wall clock,Store,3,4317,906
+ORD-10667,2025-07-28,Raipur,Fashion,Sneakers,Store,3,4842,594
+ORD-10668,2025-07-29,Jaipur,Home & living,Curtains,Online,2,2378,412
+ORD-10669,2025-07-29,Mumbai,Fashion,Sneakers,Store,1,1614,458
+ORD-10670,2025-07-29,Mumbai,Home & living,Desk lamp,Store,3,4587,1241
+ORD-10671,2025-07-30,Bengaluru,Fashion,Sneakers,Store,2,3058,960
+ORD-10672,2025-07-30,Delhi,Electronics,Headphones,Store,1,2184,741
+ORD-10673,2025-07-30,Jaipur,Home & living,Desk lamp,Online,2,2888,868
+ORD-10674,2025-07-31,Delhi,Books,Paperback,Store,2,898,140
+ORD-10675,2025-07-31,Delhi,Fashion,T-shirt,Store,1,699,146
+ORD-10676,2025-08-01,Bengaluru,Electronics,Speaker,Online,2,3398,930
+ORD-10677,2025-08-01,Delhi,Electronics,Headphones,Store,1,2299,519
+ORD-10678,2025-08-01,Jaipur,Beauty,Serum,Online,1,719,201
+ORD-10679,2025-08-01,Jaipur,Electronics,Speaker,Online,3,5697,1376
+ORD-10680,2025-08-01,Mumbai,Home & living,Curtains,Online,2,2378,303
+ORD-10681,2025-08-02,Bengaluru,Beauty,Serum,Store,2,1518,410
+ORD-10682,2025-08-02,Jaipur,Beauty,Serum,Store,1,679,197
+ORD-10683,2025-08-02,Jaipur,Electronics,Speaker,Store,3,5697,1016
+ORD-10684,2025-08-02,Jaipur,Sports,Football,Online,1,1104,157
+ORD-10685,2025-08-02,Jaipur,Sports,Yoga mat,Online,1,999,284
+ORD-10686,2025-08-02,Mumbai,Books,Hardcover,Store,1,799,254
+ORD-10687,2025-08-02,Mumbai,Sports,Football,Online,1,1299,343
+ORD-10688,2025-08-02,Pune,Fashion,Sneakers,Online,1,1444,366
+ORD-10689,2025-08-03,Jaipur,Books,Hardcover,Store,1,759,220
+ORD-10690,2025-08-03,Mumbai,Beauty,Serum,Online,2,1438,367
+ORD-10691,2025-08-04,Delhi,Beauty,Serum,Store,1,799,141
+ORD-10692,2025-08-04,Jaipur,Beauty,Perfume,Online,1,1274,310
+ORD-10693,2025-08-05,Delhi,Electronics,Smartwatch,Online,2,4588,684
+ORD-10694,2025-08-05,Delhi,Home & living,Wall clock,Store,1,1439,238
+ORD-10695,2025-08-05,Pune,Beauty,Perfume,Online,2,2848,386
+ORD-10696,2025-08-05,Raipur,Sports,Football,Online,1,1104,334
+ORD-10697,2025-08-06,Bengaluru,Fashion,Jacket,Store,3,5397,1467
+ORD-10698,2025-08-06,Jaipur,Electronics,Smartwatch,Online,1,2294,559
+ORD-10699,2025-08-06,Jaipur,Home & living,Wall clock,Store,1,1599,358
+ORD-10700,2025-08-06,Mumbai,Electronics,Headphones,Store,2,4138,702
+ORD-10701,2025-08-06,Mumbai,Fashion,T-shirt,Store,1,594,94
+ORD-10702,2025-08-07,Delhi,Beauty,Serum,Online,1,799,138
+ORD-10703,2025-08-07,Jaipur,Electronics,Headphones,Online,1,1954,499
+ORD-10704,2025-08-07,Jaipur,Electronics,Headphones,Online,1,1954,565
+ORD-10705,2025-08-07,Pune,Beauty,Serum,Store,1,799,211
+ORD-10706,2025-08-07,Pune,Home & living,Curtains,Online,1,1259,388
+ORD-10707,2025-08-08,Bengaluru,Fashion,Sneakers,Store,2,2888,787
+ORD-10708,2025-08-09,Bengaluru,Electronics,Headphones,Online,3,6207,1041
+ORD-10709,2025-08-09,Bengaluru,Home & living,Curtains,Online,1,1329,306
+ORD-10710,2025-08-09,Jaipur,Home & living,Desk lamp,Store,1,1444,310
+ORD-10711,2025-08-09,Mumbai,Home & living,Curtains,Store,1,1399,261
+ORD-10712,2025-08-09,Pune,Books,Paperback,Online,1,499,111
+ORD-10713,2025-08-09,Pune,Home & living,Curtains,Online,1,1259,307
+ORD-10714,2025-08-09,Raipur,Home & living,Desk lamp,Store,1,1444,258
+ORD-10715,2025-08-10,Delhi,Sports,Yoga mat,Store,1,849,120
+ORD-10716,2025-08-10,Mumbai,Sports,Yoga mat,Online,1,999,282
+ORD-10717,2025-08-11,Delhi,Fashion,Sneakers,Store,1,1529,357
+ORD-10718,2025-08-11,Jaipur,Beauty,Serum,Store,2,1518,183
+ORD-10719,2025-08-11,Mumbai,Home & living,Desk lamp,Store,3,5097,1583
+ORD-10720,2025-08-11,Pune,Books,Paperback,Online,2,948,119
+ORD-10721,2025-08-11,Raipur,Home & living,Wall clock,Store,2,2878,754
+ORD-10722,2025-08-12,Bengaluru,Beauty,Serum,Store,1,759,157
+ORD-10723,2025-08-12,Bengaluru,Home & living,Wall clock,Store,1,1359,429
+ORD-10724,2025-08-12,Delhi,Home & living,Desk lamp,Store,1,1614,301
+ORD-10725,2025-08-13,Bengaluru,Electronics,Headphones,Online,1,2184,315
+ORD-10726,2025-08-13,Delhi,Electronics,Headphones,Store,1,1954,449
+ORD-10727,2025-08-13,Jaipur,Beauty,Serum,Store,1,719,87
+ORD-10728,2025-08-13,Jaipur,Beauty,Serum,Store,1,799,137
+ORD-10729,2025-08-13,Jaipur,Home & living,Wall clock,Store,1,1439,397
+ORD-10730,2025-08-14,Bengaluru,Books,Paperback,Online,1,449,137
+ORD-10731,2025-08-14,Jaipur,Home & living,Curtains,Online,1,1189,364
+ORD-10732,2025-08-14,Jaipur,Home & living,Wall clock,Store,1,1519,406
+ORD-10733,2025-08-15,Delhi,Fashion,Sneakers,Online,2,3398,1011
+ORD-10734,2025-08-15,Delhi,Sports,Yoga mat,Store,2,1898,614
+ORD-10735,2025-08-15,Jaipur,Home & living,Desk lamp,Online,2,3398,744
+ORD-10736,2025-08-15,Mumbai,Electronics,Smartwatch,Online,1,2429,807
+ORD-10737,2025-08-15,Pune,Beauty,Serum,Store,1,719,179
+ORD-10738,2025-08-16,Bengaluru,Beauty,Perfume,Online,1,1274,396
+ORD-10739,2025-08-16,Delhi,Electronics,Smartwatch,Online,2,5398,1160
+ORD-10740,2025-08-16,Delhi,Fashion,Jacket,Store,1,1699,410
+ORD-10741,2025-08-16,Mumbai,Fashion,Jacket,Online,1,1699,388
+ORD-10742,2025-08-16,Mumbai,Fashion,T-shirt,Store,2,1258,299
+ORD-10743,2025-08-16,Pune,Beauty,Serum,Online,3,2277,676
+ORD-10744,2025-08-17,Bengaluru,Books,Hardcover,Online,1,679,88
+ORD-10745,2025-08-17,Delhi,Electronics,Speaker,Online,1,1799,587
+ORD-10746,2025-08-17,Mumbai,Home & living,Wall clock,Store,1,1599,420
+ORD-10747,2025-08-17,Mumbai,Sports,Yoga mat,Store,1,999,210
+ORD-10748,2025-08-17,Raipur,Beauty,Perfume,Online,1,1349,398
+ORD-10749,2025-08-17,Raipur,Fashion,Jacket,Online,3,5397,1129
+ORD-10750,2025-08-18,Jaipur,Books,Paperback,Store,1,499,145
+ORD-10751,2025-08-18,Pune,Electronics,Speaker,Store,4,7996,1305
+ORD-10752,2025-08-19,Bengaluru,Fashion,Jacket,Store,1,1799,486
+ORD-10753,2025-08-19,Mumbai,Beauty,Perfume,Online,1,1274,219
+ORD-10754,2025-08-20,Jaipur,Sports,Football,Store,1,1299,259
+ORD-10755,2025-08-20,Mumbai,Books,Hardcover,Online,3,2397,673
+ORD-10756,2025-08-20,Pune,Beauty,Serum,Online,1,799,102
+ORD-10757,2025-08-20,Raipur,Sports,Football,Online,1,1234,393
+ORD-10758,2025-08-21,Mumbai,Electronics,Headphones,Online,1,2184,435
+ORD-10759,2025-08-22,Bengaluru,Electronics,Speaker,Store,1,1999,529
+ORD-10760,2025-08-22,Delhi,Fashion,Jacket,Store,1,1799,393
+ORD-10761,2025-08-22,Delhi,Home & living,Curtains,Store,1,1259,374
+ORD-10762,2025-08-23,Delhi,Fashion,Jacket,Store,1,1699,377
+ORD-10763,2025-08-23,Delhi,Sports,Football,Online,1,1299,314
+ORD-10764,2025-08-23,Jaipur,Beauty,Perfume,Online,3,4272,1346
+ORD-10765,2025-08-23,Raipur,Electronics,Headphones,Online,1,2184,412
+ORD-10766,2025-08-24,Delhi,Fashion,T-shirt,Store,1,594,193
+ORD-10767,2025-08-24,Delhi,Home & living,Wall clock,Store,1,1439,315
+ORD-10768,2025-08-24,Jaipur,Beauty,Serum,Online,2,1598,232
+ORD-10769,2025-08-25,Bengaluru,Beauty,Perfume,Online,2,2548,765
+ORD-10770,2025-08-25,Bengaluru,Sports,Yoga mat,Online,2,1898,518
+ORD-10771,2025-08-25,Jaipur,Books,Paperback,Online,1,499,122
+ORD-10772,2025-08-25,Mumbai,Beauty,Perfume,Store,1,1424,274
+ORD-10773,2025-08-26,Mumbai,Fashion,Sneakers,Online,1,1444,407
+ORD-10774,2025-08-27,Raipur,Fashion,Jacket,Online,3,5097,877
+ORD-10775,2025-08-28,Delhi,Electronics,Smartwatch,Online,2,4588,1228
+ORD-10776,2025-08-28,Delhi,Fashion,Jacket,Store,2,3598,1158
+ORD-10777,2025-08-28,Mumbai,Books,Paperback,Online,2,848,248
+ORD-10778,2025-08-28,Mumbai,Electronics,Headphones,Online,1,2184,451
+ORD-10779,2025-08-28,Pune,Fashion,Sneakers,Store,1,1444,302
+ORD-10780,2025-08-29,Delhi,Sports,Football,Store,1,1234,369
+ORD-10781,2025-08-29,Jaipur,Sports,Football,Online,1,1299,209
+ORD-10782,2025-08-30,Bengaluru,Home & living,Desk lamp,Online,1,1614,291
+ORD-10783,2025-08-30,Mumbai,Sports,Yoga mat,Online,1,849,288
+ORD-10784,2025-08-31,Jaipur,Books,Paperback,Store,4,1896,249
+ORD-10785,2025-08-31,Jaipur,Fashion,Jacket,Online,2,3798,1217
+ORD-10786,2025-08-31,Jaipur,Home & living,Curtains,Store,1,1189,168
+ORD-10787,2025-08-31,Jaipur,Home & living,Wall clock,Store,2,2878,891
+ORD-10788,2025-08-31,Pune,Beauty,Perfume,Store,2,2998,673
+ORD-10789,2025-08-31,Pune,Fashion,Sneakers,Store,1,1699,390
+ORD-10790,2025-08-31,Raipur,Beauty,Serum,Store,2,1358,216
+ORD-10791,2025-09-02,Bengaluru,Home & living,Curtains,Store,2,2658,614
+ORD-10792,2025-09-02,Jaipur,Electronics,Speaker,Online,1,1899,350
+ORD-10793,2025-09-02,Jaipur,Fashion,Jacket,Store,4,6797,1131
+ORD-10794,2025-09-02,Jaipur,Home & living,Desk lamp,Online,1,1699,338
+ORD-10795,2025-09-02,Mumbai,Fashion,Sneakers,Online,1,1444,390
+ORD-10796,2025-09-02,Raipur,Home & living,Curtains,Store,2,2518,634
+ORD-10797,2025-09-03,Bengaluru,Beauty,Serum,Online,1,679,182
+ORD-10798,2025-09-03,Delhi,Sports,Yoga mat,Store,1,949,187
+ORD-10799,2025-09-03,Pune,Electronics,Speaker,Online,1,1999,455
+ORD-10800,2025-09-04,Bengaluru,Home & living,Curtains,Online,1,1399,175
+ORD-10801,2025-09-04,Bengaluru,Home & living,Curtains,Store,2,2378,682
+ORD-10802,2025-09-04,Delhi,Beauty,Perfume,Online,1,1499,225
+ORD-10803,2025-09-04,Delhi,Electronics,Speaker,Store,2,3798,995
+ORD-10804,2025-09-04,Delhi,Home & living,Desk lamp,Store,3,4332,1273
+ORD-10805,2025-09-04,Jaipur,Electronics,Headphones,Online,2,4598,808
+ORD-10806,2025-09-04,Raipur,Electronics,Headphones,Online,2,4138,993
+ORD-10807,2025-09-05,Delhi,Sports,Football,Store,1,1104,241
+ORD-10808,2025-09-05,Mumbai,Sports,Yoga mat,Online,1,999,294
+ORD-10809,2025-09-06,Bengaluru,Beauty,Perfume,Online,1,1424,204
+ORD-10810,2025-09-06,Delhi,Books,Paperback,Store,1,474,144
+ORD-10811,2025-09-06,Mumbai,Fashion,Jacket,Store,1,1799,434
+ORD-10812,2025-09-06,Raipur,Electronics,Speaker,Store,1,1899,336
+ORD-10813,2025-09-08,Bengaluru,Fashion,T-shirt,Store,2,1188,188
+ORD-10814,2025-09-08,Jaipur,Home & living,Curtains,Online,2,2658,447
+ORD-10815,2025-09-08,Raipur,Electronics,Speaker,Online,3,5697,1595
+ORD-10816,2025-09-09,Jaipur,Home & living,Curtains,Store,2,2798,410
+ORD-10817,2025-09-09,Pune,Sports,Yoga mat,Online,2,1798,230
+ORD-10818,2025-09-10,Delhi,Sports,Yoga mat,Store,1,999,131
+ORD-10819,2025-09-10,Mumbai,Electronics,Smartwatch,Online,1,2699,721
+ORD-10820,2025-09-10,Mumbai,Fashion,Sneakers,Online,2,2888,504
+ORD-10821,2025-09-12,Delhi,Beauty,Perfume,Online,1,1274,362
+ORD-10822,2025-09-12,Delhi,Home & living,Desk lamp,Store,3,4332,934
+ORD-10823,2025-09-12,Pune,Sports,Yoga mat,Online,1,849,272
+ORD-10824,2025-09-13,Bengaluru,Sports,Yoga mat,Online,1,849,257
+ORD-10825,2025-09-13,Jaipur,Electronics,Speaker,Online,1,1699,430
+ORD-10826,2025-09-14,Bengaluru,Sports,Football,Store,1,1104,317
+ORD-10827,2025-09-14,Delhi,Beauty,Perfume,Online,1,1274,412
+ORD-10828,2025-09-14,Delhi,Home & living,Wall clock,Online,1,1519,195
+ORD-10829,2025-09-14,Jaipur,Sports,Football,Store,1,1299,316
+ORD-10830,2025-09-14,Mumbai,Sports,Yoga mat,Online,2,1698,400
+ORD-10831,2025-09-15,Jaipur,Books,Hardcover,Store,1,719,131
+ORD-10832,2025-09-15,Mumbai,Beauty,Perfume,Store,3,4047,825
+ORD-10833,2025-09-15,Mumbai,Beauty,Serum,Store,1,679,225
+ORD-10834,2025-09-15,Mumbai,Fashion,Jacket,Store,2,3998,817
+ORD-10835,2025-09-16,Delhi,Sports,Yoga mat,Store,1,849,231
+ORD-10836,2025-09-16,Mumbai,Beauty,Serum,Store,1,719,169
+ORD-10837,2025-09-17,Delhi,Electronics,Headphones,Online,2,4598,674
+ORD-10838,2025-09-17,Delhi,Fashion,Sneakers,Online,2,2888,801
+ORD-10839,2025-09-17,Jaipur,Fashion,Sneakers,Online,1,1444,353
+ORD-10840,2025-09-17,Jaipur,Sports,Yoga mat,Store,1,899,286
+ORD-10841,2025-09-17,Raipur,Electronics,Headphones,Store,2,4138,979
+ORD-10842,2025-09-18,Delhi,Fashion,T-shirt,Store,1,629,104
+ORD-10843,2025-09-18,Jaipur,Beauty,Perfume,Online,1,1274,383
+ORD-10844,2025-09-18,Jaipur,Electronics,Speaker,Online,2,3398,898
+ORD-10845,2025-09-18,Mumbai,Electronics,Smartwatch,Online,1,2294,762
+ORD-10846,2025-09-18,Mumbai,Home & living,Curtains,Store,2,2658,439
+ORD-10847,2025-09-18,Pune,Books,Paperback,Online,1,449,109
+ORD-10848,2025-09-19,Jaipur,Beauty,Serum,Online,1,799,196
+ORD-10849,2025-09-20,Bengaluru,Home & living,Wall clock,Store,1,1599,508
+ORD-10850,2025-09-20,Delhi,Beauty,Perfume,Online,1,1499,218
+ORD-10851,2025-09-20,Mumbai,Beauty,Serum,Store,1,679,150
+ORD-10852,2025-09-20,Raipur,Books,Paperback,Online,1,449,64
+ORD-10853,2025-09-21,Pune,Books,Hardcover,Store,1,759,122
+ORD-10854,2025-09-22,Delhi,Books,Paperback,Store,1,449,129
+ORD-10855,2025-09-22,Jaipur,Books,Hardcover,Store,1,719,176
+ORD-10856,2025-09-22,Mumbai,Sports,Football,Online,1,1104,295
+ORD-10857,2025-09-22,Pune,Electronics,Headphones,Store,1,2184,515
+ORD-10858,2025-09-22,Pune,Electronics,Headphones,Store,3,6897,1691
+ORD-10859,2025-09-22,Pune,Fashion,Jacket,Store,1,1799,374
+ORD-10860,2025-09-23,Bengaluru,Books,Hardcover,Online,2,1438,353
+ORD-10861,2025-09-23,Bengaluru,Books,Hardcover,Store,1,679,98
+ORD-10862,2025-09-23,Bengaluru,Home & living,Curtains,Online,3,3777,1036
+ORD-10863,2025-09-23,Mumbai,Fashion,Sneakers,Store,2,2888,729
+ORD-10864,2025-09-23,Mumbai,Sports,Football,Online,1,1169,159
+ORD-10865,2025-09-23,Pune,Fashion,Sneakers,Store,1,1529,488
+ORD-10866,2025-09-23,Raipur,Home & living,Desk lamp,Online,4,6796,1493
+ORD-10867,2025-09-24,Bengaluru,Home & living,Desk lamp,Store,2,3398,705
+ORD-10868,2025-09-24,Delhi,Beauty,Serum,Online,1,719,182
+ORD-10869,2025-09-24,Jaipur,Fashion,Jacket,Online,3,5997,970
+ORD-10870,2025-09-24,Jaipur,Home & living,Desk lamp,Online,1,1614,374
+ORD-10871,2025-09-24,Mumbai,Beauty,Serum,Store,1,719,202
+ORD-10872,2025-09-25,Jaipur,Beauty,Perfume,Store,2,2848,419
+ORD-10873,2025-09-26,Bengaluru,Electronics,Speaker,Store,2,3998,653
+ORD-10874,2025-09-26,Jaipur,Beauty,Perfume,Online,1,1499,344
+ORD-10875,2025-09-26,Jaipur,Electronics,Smartwatch,Online,1,2564,815
+ORD-10876,2025-09-26,Mumbai,Books,Hardcover,Online,2,1438,263
+ORD-10877,2025-09-26,Mumbai,Home & living,Curtains,Online,1,1399,176
+ORD-10878,2025-09-26,Mumbai,Home & living,Desk lamp,Store,2,3398,732
+ORD-10879,2025-09-27,Bengaluru,Home & living,Wall clock,Store,2,3038,616
+ORD-10880,2025-09-27,Delhi,Beauty,Perfume,Store,4,5396,1391
+ORD-10881,2025-09-27,Delhi,Fashion,T-shirt,Online,1,664,101
+ORD-10882,2025-09-27,Jaipur,Books,Hardcover,Online,1,759,238
+ORD-10883,2025-09-27,Jaipur,Fashion,Jacket,Online,1,1999,547
+ORD-10884,2025-09-27,Mumbai,Electronics,Speaker,Online,3,5097,1005
+ORD-10885,2025-09-27,Raipur,Books,Hardcover,Store,1,759,122
+ORD-10886,2025-09-27,Raipur,Fashion,Jacket,Store,1,1799,610
+ORD-10887,2025-09-28,Delhi,Books,Paperback,Store,1,474,147
+ORD-10888,2025-09-28,Delhi,Home & living,Desk lamp,Store,1,1699,507
+ORD-10889,2025-09-28,Delhi,Sports,Football,Store,1,1104,222
+ORD-10890,2025-09-28,Mumbai,Beauty,Perfume,Store,1,1349,403
+ORD-10891,2025-09-29,Mumbai,Electronics,Headphones,Online,2,4138,770
+ORD-10892,2025-09-29,Pune,Beauty,Perfume,Online,1,1274,279
+ORD-10893,2025-09-30,Delhi,Electronics,Headphones,Online,4,7817,1538
+ORD-10894,2025-09-30,Jaipur,Beauty,Serum,Store,1,719,239
+ORD-10895,2025-09-30,Mumbai,Electronics,Headphones,Online,1,2299,606
+ORD-10896,2025-09-30,Mumbai,Electronics,Headphones,Store,1,2069,299
+ORD-10897,2025-09-30,Pune,Electronics,Smartwatch,Online,1,2294,497
+ORD-10898,2025-09-30,Raipur,Beauty,Perfume,Store,3,4047,685
+ORD-10899,2025-09-30,Raipur,Electronics,Headphones,Online,1,2299,432
+ORD-10900,2025-10-01,Mumbai,Books,Hardcover,Online,1,679,128
+ORD-10901,2025-10-01,Mumbai,Electronics,Speaker,Store,1,1699,561
+ORD-10902,2025-10-01,Pune,Beauty,Perfume,Online,1,1499,439
+ORD-10903,2025-10-01,Pune,Fashion,Sneakers,Store,3,4332,1081
+ORD-10904,2025-10-02,Bengaluru,Beauty,Serum,Online,1,719,94
+ORD-10905,2025-10-02,Delhi,Home & living,Desk lamp,Online,3,5097,1054
+ORD-10906,2025-10-02,Delhi,Sports,Yoga mat,Online,4,3796,1243
+ORD-10907,2025-10-03,Jaipur,Fashion,Sneakers,Online,1,1529,349
+ORD-10908,2025-10-03,Jaipur,Sports,Football,Store,1,1299,162
+ORD-10909,2025-10-03,Pune,Electronics,Headphones,Store,1,2299,531
+ORD-10910,2025-10-04,Bengaluru,Fashion,T-shirt,Online,2,1398,422
+ORD-10911,2025-10-04,Jaipur,Electronics,Speaker,Store,3,5397,1779
+ORD-10912,2025-10-04,Jaipur,Fashion,Jacket,Store,1,1999,488
+ORD-10913,2025-10-04,Raipur,Home & living,Desk lamp,Store,3,4587,1112
+ORD-10914,2025-10-05,Bengaluru,Electronics,Headphones,Online,1,2184,341
+ORD-10915,2025-10-05,Delhi,Electronics,Speaker,Store,1,1799,585
+ORD-10916,2025-10-05,Jaipur,Beauty,Serum,Online,1,759,235
+ORD-10917,2025-10-05,Jaipur,Books,Paperback,Store,2,898,257
+ORD-10918,2025-10-05,Jaipur,Home & living,Wall clock,Online,1,1599,356
+ORD-10919,2025-10-06,Jaipur,Beauty,Perfume,Online,1,1499,232
+ORD-10920,2025-10-06,Jaipur,Fashion,Sneakers,Store,3,5097,693
+ORD-10921,2025-10-06,Jaipur,Sports,Yoga mat,Store,1,849,153
+ORD-10922,2025-10-06,Mumbai,Electronics,Smartwatch,Online,2,5128,1654
+ORD-10923,2025-10-06,Raipur,Sports,Yoga mat,Online,1,849,256
+ORD-10924,2025-10-07,Bengaluru,Beauty,Serum,Online,1,799,190
+ORD-10925,2025-10-07,Delhi,Beauty,Serum,Store,1,799,196
+ORD-10926,2025-10-07,Mumbai,Electronics,Headphones,Online,4,7817,1605
+ORD-10927,2025-10-08,Delhi,Fashion,Jacket,Store,2,3398,1059
+ORD-10928,2025-10-08,Delhi,Home & living,Wall clock,Online,1,1599,505
+ORD-10929,2025-10-08,Jaipur,Beauty,Serum,Store,1,759,137
+ORD-10930,2025-10-08,Jaipur,Electronics,Headphones,Online,1,2069,622
+ORD-10931,2025-10-08,Mumbai,Home & living,Curtains,Online,2,2658,531
+ORD-10932,2025-10-09,Bengaluru,Electronics,Speaker,Online,2,3798,1140
+ORD-10933,2025-10-09,Bengaluru,Fashion,T-shirt,Online,1,699,235
+ORD-10934,2025-10-09,Delhi,Books,Paperback,Online,2,848,248
+ORD-10935,2025-10-09,Delhi,Books,Paperback,Store,3,1347,266
+ORD-10936,2025-10-09,Mumbai,Sports,Yoga mat,Online,1,949,157
+ORD-10937,2025-10-09,Pune,Sports,Football,Online,2,2598,854
+ORD-10938,2025-10-10,Bengaluru,Electronics,Smartwatch,Store,1,2429,787
+ORD-10939,2025-10-10,Bengaluru,Home & living,Wall clock,Store,2,3038,387
+ORD-10940,2025-10-10,Delhi,Fashion,Jacket,Store,1,1899,237
+ORD-10941,2025-10-10,Jaipur,Fashion,T-shirt,Store,1,594,122
+ORD-10942,2025-10-10,Mumbai,Electronics,Smartwatch,Store,1,2699,427
+ORD-10943,2025-10-11,Bengaluru,Beauty,Perfume,Online,1,1274,243
+ORD-10944,2025-10-11,Delhi,Beauty,Perfume,Online,2,2548,685
+ORD-10945,2025-10-11,Jaipur,Home & living,Curtains,Online,1,1399,189
+ORD-10946,2025-10-11,Mumbai,Electronics,Smartwatch,Store,1,2564,357
+ORD-10947,2025-10-11,Mumbai,Fashion,T-shirt,Online,2,1188,399
+ORD-10948,2025-10-11,Pune,Sports,Yoga mat,Store,2,1898,534
+ORD-10949,2025-10-11,Raipur,Books,Hardcover,Online,2,1518,197
+ORD-10950,2025-10-12,Delhi,Beauty,Perfume,Store,1,1424,405
+ORD-10951,2025-10-12,Jaipur,Beauty,Perfume,Online,2,2548,769
+ORD-10952,2025-10-12,Pune,Home & living,Curtains,Online,1,1399,277
+ORD-10953,2025-10-13,Bengaluru,Electronics,Headphones,Store,1,2184,544
+ORD-10954,2025-10-13,Mumbai,Home & living,Curtains,Online,1,1329,395
+ORD-10955,2025-10-13,Pune,Electronics,Speaker,Online,2,3798,595
+ORD-10956,2025-10-14,Bengaluru,Fashion,T-shirt,Store,1,664,93
+ORD-10957,2025-10-14,Jaipur,Sports,Football,Online,1,1234,367
+ORD-10958,2025-10-14,Pune,Books,Hardcover,Store,1,799,232
+ORD-10959,2025-10-15,Bengaluru,Beauty,Serum,Store,1,719,239
+ORD-10960,2025-10-15,Delhi,Fashion,T-shirt,Online,1,699,230
+ORD-10961,2025-10-15,Delhi,Home & living,Wall clock,Online,1,1519,454
+ORD-10962,2025-10-15,Jaipur,Fashion,Sneakers,Store,2,3058,699
+ORD-10963,2025-10-15,Jaipur,Sports,Football,Online,2,2598,569
+ORD-10964,2025-10-15,Mumbai,Books,Paperback,Store,1,499,108
+ORD-10965,2025-10-15,Mumbai,Sports,Football,Store,2,2598,793
+ORD-10966,2025-10-15,Pune,Home & living,Desk lamp,Store,1,1699,553
+ORD-10967,2025-10-15,Raipur,Sports,Yoga mat,Online,1,849,108
+ORD-10968,2025-10-16,Bengaluru,Electronics,Smartwatch,Online,1,2699,905
+ORD-10969,2025-10-16,Raipur,Beauty,Perfume,Online,1,1499,261
+ORD-10970,2025-10-16,Raipur,Fashion,Jacket,Online,1,1899,300
+ORD-10971,2025-10-17,Delhi,Electronics,Smartwatch,Online,4,9716,2186
+ORD-10972,2025-10-17,Delhi,Home & living,Curtains,Online,1,1329,201
+ORD-10973,2025-10-17,Jaipur,Sports,Yoga mat,Store,2,1798,239
+ORD-10974,2025-10-17,Mumbai,Home & living,Wall clock,Online,1,1359,244
+ORD-10975,2025-10-17,Pune,Fashion,Sneakers,Store,4,6456,1637
+ORD-10976,2025-10-17,Raipur,Beauty,Perfume,Store,1,1499,197
+ORD-10977,2025-10-17,Raipur,Sports,Yoga mat,Store,3,2697,891
+ORD-10978,2025-10-18,Jaipur,Electronics,Speaker,Store,1,1999,447
+ORD-10979,2025-10-18,Mumbai,Fashion,Sneakers,Store,2,3398,1018
+ORD-10980,2025-10-18,Pune,Sports,Yoga mat,Store,1,899,133
+ORD-10981,2025-10-19,Bengaluru,Books,Hardcover,Store,1,759,117
+ORD-10982,2025-10-19,Bengaluru,Home & living,Wall clock,Store,2,3038,850
+ORD-10983,2025-10-19,Delhi,Home & living,Curtains,Online,1,1189,162
+ORD-10984,2025-10-19,Jaipur,Sports,Football,Online,1,1234,357
+ORD-10985,2025-10-19,Mumbai,Electronics,Smartwatch,Online,2,4588,561
+ORD-10986,2025-10-19,Pune,Books,Paperback,Online,1,424,104
+ORD-10987,2025-10-19,Pune,Home & living,Wall clock,Store,1,1519,409
+ORD-10988,2025-10-19,Raipur,Books,Paperback,Online,1,499,110
+ORD-10989,2025-10-20,Bengaluru,Beauty,Perfume,Store,1,1499,420
+ORD-10990,2025-10-20,Delhi,Electronics,Speaker,Store,2,3998,763
+ORD-10991,2025-10-20,Jaipur,Electronics,Speaker,Online,1,1699,274
+ORD-10992,2025-10-20,Jaipur,Fashion,Sneakers,Store,2,3228,533
+ORD-10993,2025-10-20,Mumbai,Sports,Football,Store,1,1169,373
+ORD-10994,2025-10-21,Bengaluru,Fashion,Sneakers,Store,1,1444,177
+ORD-10995,2025-10-21,Delhi,Books,Paperback,Store,2,848,230
+ORD-10996,2025-10-21,Jaipur,Fashion,Jacket,Online,1,1999,301
+ORD-10997,2025-10-21,Mumbai,Fashion,Sneakers,Online,1,1444,332
+ORD-10998,2025-10-21,Mumbai,Fashion,Sneakers,Online,3,4332,857
+ORD-10999,2025-10-21,Pune,Fashion,Sneakers,Online,1,1444,319
+ORD-11000,2025-10-22,Jaipur,Electronics,Speaker,Store,1,1899,351
+ORD-11001,2025-10-22,Mumbai,Home & living,Curtains,Online,1,1259,318
+ORD-11002,2025-10-22,Raipur,Fashion,Jacket,Online,2,3998,1017
+ORD-11003,2025-10-23,Bengaluru,Electronics,Speaker,Store,1,1799,428
+ORD-11004,2025-10-23,Delhi,Fashion,T-shirt,Store,1,594,166
+ORD-11005,2025-10-23,Mumbai,Books,Hardcover,Online,3,2037,291
+ORD-11006,2025-10-23,Mumbai,Electronics,Speaker,Store,1,1799,428
+ORD-11007,2025-10-23,Mumbai,Home & living,Wall clock,Online,1,1359,293
+ORD-11008,2025-10-24,Delhi,Home & living,Curtains,Store,3,3777,1079
+ORD-11009,2025-10-24,Jaipur,Books,Paperback,Store,2,948,136
+ORD-11010,2025-10-24,Mumbai,Electronics,Smartwatch,Store,1,2429,467
+ORD-11011,2025-10-24,Mumbai,Electronics,Speaker,Store,1,1699,418
+ORD-11012,2025-10-24,Pune,Fashion,T-shirt,Store,1,664,86
+ORD-11013,2025-10-24,Pune,Sports,Football,Online,3,3897,951
+ORD-11014,2025-10-24,Raipur,Books,Paperback,Online,1,474,127
+ORD-11015,2025-10-25,Jaipur,Beauty,Perfume,Store,1,1499,377
+ORD-11016,2025-10-25,Mumbai,Electronics,Headphones,Online,2,4598,732
+ORD-11017,2025-10-25,Mumbai,Fashion,Sneakers,Store,2,3398,1149
+ORD-11018,2025-10-25,Pune,Fashion,Sneakers,Online,1,1444,336
+ORD-11019,2025-10-25,Raipur,Fashion,T-shirt,Store,2,1398,213
+ORD-11020,2025-10-26,Delhi,Electronics,Speaker,Online,1,1699,571
+ORD-11021,2025-10-26,Delhi,Home & living,Curtains,Online,1,1189,175
+ORD-11022,2025-10-26,Delhi,Home & living,Curtains,Store,1,1259,411
+ORD-11023,2025-10-27,Jaipur,Beauty,Perfume,Online,1,1349,272
+ORD-11024,2025-10-27,Jaipur,Home & living,Desk lamp,Online,1,1614,470
+ORD-11025,2025-10-27,Mumbai,Sports,Yoga mat,Online,2,1998,394
+ORD-11026,2025-10-27,Raipur,Fashion,Sneakers,Store,1,1444,484
+ORD-11027,2025-10-28,Bengaluru,Electronics,Smartwatch,Online,2,4858,1004
+ORD-11028,2025-10-28,Bengaluru,Fashion,Sneakers,Online,1,1529,322
+ORD-11029,2025-10-28,Bengaluru,Fashion,Sneakers,Online,1,1614,266
+ORD-11030,2025-10-28,Jaipur,Beauty,Perfume,Store,2,2998,746
+ORD-11031,2025-10-28,Mumbai,Home & living,Desk lamp,Online,2,2888,562
+ORD-11032,2025-10-28,Pune,Sports,Football,Online,1,1234,234
+ORD-11033,2025-10-28,Pune,Sports,Yoga mat,Online,1,849,131
+ORD-11034,2025-10-28,Raipur,Electronics,Smartwatch,Store,1,2699,797
+ORD-11035,2025-10-29,Bengaluru,Fashion,Jacket,Store,2,3798,794
+ORD-11036,2025-10-29,Mumbai,Books,Paperback,Store,1,474,84
+ORD-11037,2025-10-29,Mumbai,Home & living,Curtains,Store,1,1259,383
+ORD-11038,2025-10-29,Pune,Books,Hardcover,Online,1,679,136
+ORD-11039,2025-10-30,Pune,Fashion,Jacket,Online,2,3998,974
+ORD-11040,2025-10-31,Delhi,Fashion,Sneakers,Store,1,1444,357
+ORD-11041,2025-10-31,Jaipur,Electronics,Smartwatch,Store,1,2294,603
+ORD-11042,2025-11-01,Bengaluru,Home & living,Curtains,Store,2,2378,315
+ORD-11043,2025-11-01,Mumbai,Sports,Yoga mat,Store,1,849,287
+ORD-11044,2025-11-01,Pune,Home & living,Desk lamp,Online,1,1699,301
+ORD-11045,2025-11-02,Delhi,Beauty,Perfume,Online,1,1424,276
+ORD-11046,2025-11-02,Delhi,Books,Paperback,Online,1,449,62
+ORD-11047,2025-11-02,Delhi,Fashion,T-shirt,Store,1,629,84
+ORD-11048,2025-11-02,Jaipur,Books,Hardcover,Store,1,759,164
+ORD-11049,2025-11-02,Jaipur,Electronics,Headphones,Online,1,2184,632
+ORD-11050,2025-11-02,Pune,Fashion,Sneakers,Store,1,1529,395
+ORD-11051,2025-11-03,Delhi,Sports,Football,Store,1,1234,308
+ORD-11052,2025-11-03,Jaipur,Fashion,Jacket,Store,1,1699,254
+ORD-11053,2025-11-04,Delhi,Beauty,Serum,Online,1,759,162
+ORD-11054,2025-11-04,Delhi,Books,Paperback,Store,3,1422,382
+ORD-11055,2025-11-04,Jaipur,Fashion,Sneakers,Online,1,1529,359
+ORD-11056,2025-11-04,Jaipur,Sports,Yoga mat,Store,1,999,321
+ORD-11057,2025-11-05,Delhi,Beauty,Perfume,Online,1,1499,392
+ORD-11058,2025-11-05,Jaipur,Beauty,Perfume,Online,3,4497,1262
+ORD-11059,2025-11-05,Mumbai,Home & living,Curtains,Store,2,2378,381
+ORD-11060,2025-11-06,Bengaluru,Beauty,Serum,Online,3,2157,696
+ORD-11061,2025-11-06,Delhi,Electronics,Speaker,Online,1,1899,328
+ORD-11062,2025-11-06,Mumbai,Books,Paperback,Store,3,1422,442
+ORD-11063,2025-11-06,Mumbai,Fashion,Sneakers,Store,3,4587,1177
+ORD-11064,2025-11-06,Raipur,Home & living,Desk lamp,Online,1,1614,233
+ORD-11065,2025-11-06,Raipur,Sports,Football,Online,1,1234,183
+ORD-11066,2025-11-07,Delhi,Sports,Yoga mat,Online,1,899,163
+ORD-11067,2025-11-07,Mumbai,Sports,Football,Online,1,1234,181
+ORD-11068,2025-11-08,Delhi,Fashion,Jacket,Online,1,1799,509
+ORD-11069,2025-11-08,Delhi,Fashion,T-shirt,Store,3,1887,449
+ORD-11070,2025-11-08,Jaipur,Electronics,Speaker,Online,1,1999,325
+ORD-11071,2025-11-08,Pune,Books,Paperback,Store,1,449,133
+ORD-11072,2025-11-08,Pune,Electronics,Headphones,Store,4,8736,1188
+ORD-11073,2025-11-08,Pune,Home & living,Wall clock,Store,1,1599,496
+ORD-11074,2025-11-08,Raipur,Fashion,Sneakers,Store,1,1699,482
+ORD-11075,2025-11-08,Raipur,Fashion,T-shirt,Store,2,1328,375
+ORD-11076,2025-11-09,Pune,Beauty,Serum,Online,2,1438,437
+ORD-11077,2025-11-09,Pune,Home & living,Desk lamp,Store,1,1699,566
+ORD-11078,2025-11-09,Raipur,Electronics,Speaker,Online,1,1899,313
+ORD-11079,2025-11-10,Delhi,Beauty,Perfume,Store,2,2848,461
+ORD-11080,2025-11-10,Delhi,Fashion,T-shirt,Online,2,1398,444
+ORD-11081,2025-11-10,Mumbai,Books,Hardcover,Online,1,719,236
+ORD-11082,2025-11-10,Mumbai,Electronics,Headphones,Online,2,4598,811
+ORD-11083,2025-11-10,Pune,Fashion,T-shirt,Store,1,699,133
+ORD-11084,2025-11-11,Jaipur,Books,Paperback,Store,1,449,107
+ORD-11085,2025-11-11,Jaipur,Fashion,Jacket,Online,2,3998,985
+ORD-11086,2025-11-11,Mumbai,Fashion,Sneakers,Store,2,2888,764
+ORD-11087,2025-11-11,Mumbai,Home & living,Wall clock,Online,3,4317,721
+ORD-11088,2025-11-11,Pune,Books,Hardcover,Store,1,759,124
+ORD-11089,2025-11-12,Delhi,Electronics,Headphones,Online,1,2299,444
+ORD-11090,2025-11-12,Mumbai,Electronics,Smartwatch,Store,2,5398,1037
+ORD-11091,2025-11-12,Mumbai,Home & living,Wall clock,Online,2,3038,774
+ORD-11092,2025-11-12,Pune,Electronics,Headphones,Online,2,4368,1248
+ORD-11093,2025-11-12,Raipur,Sports,Football,Store,1,1234,185
+ORD-11094,2025-11-13,Bengaluru,Home & living,Wall clock,Store,2,3038,392
+ORD-11095,2025-11-13,Jaipur,Home & living,Desk lamp,Online,3,4587,1048
+ORD-11096,2025-11-13,Pune,Fashion,Jacket,Store,1,1699,505
+ORD-11097,2025-11-13,Raipur,Beauty,Serum,Online,3,2277,531
+ORD-11098,2025-11-13,Raipur,Electronics,Headphones,Store,1,2299,610
+ORD-11099,2025-11-13,Raipur,Fashion,Jacket,Online,1,1799,606
+ORD-11100,2025-11-14,Delhi,Fashion,Jacket,Online,1,1799,494
+ORD-11101,2025-11-14,Jaipur,Sports,Football,Store,1,1234,340
+ORD-11102,2025-11-14,Jaipur,Sports,Yoga mat,Store,1,849,206
+ORD-11103,2025-11-14,Mumbai,Electronics,Smartwatch,Store,2,4858,684
+ORD-11104,2025-11-14,Raipur,Sports,Yoga mat,Online,2,1998,509
+ORD-11105,2025-11-15,Bengaluru,Electronics,Headphones,Online,2,3908,476
+ORD-11106,2025-11-15,Delhi,Fashion,T-shirt,Store,1,664,103
+ORD-11107,2025-11-15,Jaipur,Fashion,T-shirt,Store,2,1398,465
+ORD-11108,2025-11-15,Raipur,Fashion,T-shirt,Store,1,594,124
+ORD-11109,2025-11-16,Delhi,Fashion,Sneakers,Online,1,1529,273
+ORD-11110,2025-11-16,Mumbai,Electronics,Speaker,Online,2,3998,898
+ORD-11111,2025-11-16,Mumbai,Fashion,Sneakers,Store,1,1699,315
+ORD-11112,2025-11-16,Pune,Home & living,Wall clock,Store,1,1359,193
+ORD-11113,2025-11-16,Raipur,Books,Paperback,Store,2,898,255
+ORD-11114,2025-11-16,Raipur,Fashion,Sneakers,Store,1,1699,459
+ORD-11115,2025-11-17,Bengaluru,Home & living,Curtains,Store,1,1189,247
+ORD-11116,2025-11-17,Delhi,Electronics,Smartwatch,Online,1,2564,668
+ORD-11117,2025-11-17,Jaipur,Fashion,Sneakers,Store,2,3228,685
+ORD-11118,2025-11-17,Mumbai,Electronics,Headphones,Online,1,2299,313
+ORD-11119,2025-11-17,Mumbai,Electronics,Headphones,Online,1,2299,692
+ORD-11120,2025-11-17,Mumbai,Electronics,Smartwatch,Online,1,2699,713
+ORD-11121,2025-11-17,Mumbai,Fashion,T-shirt,Online,2,1188,272
+ORD-11122,2025-11-17,Pune,Beauty,Serum,Online,1,759,186
+ORD-11123,2025-11-17,Raipur,Home & living,Desk lamp,Online,1,1444,406
+ORD-11124,2025-11-18,Jaipur,Electronics,Speaker,Store,1,1799,581
+ORD-11125,2025-11-18,Mumbai,Fashion,Sneakers,Store,1,1699,237
+ORD-11126,2025-11-18,Mumbai,Home & living,Curtains,Online,2,2518,501
+ORD-11127,2025-11-18,Raipur,Home & living,Wall clock,Store,1,1359,418
+ORD-11128,2025-11-19,Pune,Sports,Football,Online,2,2338,354
+ORD-11129,2025-11-19,Raipur,Fashion,Jacket,Store,1,1699,442
+ORD-11130,2025-11-19,Raipur,Sports,Yoga mat,Online,1,899,241
+ORD-11131,2025-11-20,Pune,Electronics,Smartwatch,Online,3,7287,1696
+ORD-11132,2025-11-20,Pune,Fashion,T-shirt,Online,1,629,148
+ORD-11133,2025-11-20,Pune,Home & living,Desk lamp,Store,1,1614,220
+ORD-11134,2025-11-20,Pune,Sports,Football,Store,1,1234,263
+ORD-11135,2025-11-20,Raipur,Fashion,T-shirt,Store,3,1887,522
+ORD-11136,2025-11-20,Raipur,Home & living,Wall clock,Store,1,1519,289
+ORD-11137,2025-11-21,Delhi,Electronics,Speaker,Store,1,1899,580
+ORD-11138,2025-11-21,Jaipur,Home & living,Desk lamp,Online,1,1699,377
+ORD-11139,2025-11-22,Bengaluru,Beauty,Serum,Store,3,2277,706
+ORD-11140,2025-11-22,Delhi,Home & living,Curtains,Store,1,1189,214
+ORD-11141,2025-11-22,Jaipur,Home & living,Wall clock,Store,1,1439,326
+ORD-11142,2025-11-22,Raipur,Beauty,Serum,Online,4,3036,549
+ORD-11143,2025-11-23,Bengaluru,Home & living,Curtains,Online,1,1399,175
+ORD-11144,2025-11-23,Delhi,Electronics,Headphones,Online,1,2299,539
+ORD-11145,2025-11-23,Mumbai,Electronics,Headphones,Store,1,2184,592
+ORD-11146,2025-11-23,Mumbai,Electronics,Speaker,Store,1,1999,549
+ORD-11147,2025-11-23,Pune,Beauty,Perfume,Online,1,1274,231
+ORD-11148,2025-11-24,Bengaluru,Books,Paperback,Online,3,1422,380
+ORD-11149,2025-11-24,Bengaluru,Electronics,Headphones,Online,1,2299,495
+ORD-11150,2025-11-24,Bengaluru,Home & living,Desk lamp,Online,1,1529,212
+ORD-11151,2025-11-24,Delhi,Electronics,Headphones,Online,1,2299,386
+ORD-11152,2025-11-24,Delhi,Home & living,Curtains,Store,1,1259,175
+ORD-11153,2025-11-24,Pune,Books,Paperback,Online,1,449,92
+ORD-11154,2025-11-25,Delhi,Sports,Yoga mat,Store,1,899,152
+ORD-11155,2025-11-25,Pune,Sports,Yoga mat,Online,2,1798,471
+ORD-11156,2025-11-26,Mumbai,Sports,Football,Store,1,1234,243
+ORD-11157,2025-11-27,Bengaluru,Sports,Yoga mat,Online,1,849,256
+ORD-11158,2025-11-27,Mumbai,Home & living,Curtains,Store,1,1399,187
+ORD-11159,2025-11-27,Pune,Books,Paperback,Online,1,499,154
+ORD-11160,2025-11-27,Pune,Sports,Football,Store,2,2208,591
+ORD-11161,2025-11-28,Mumbai,Home & living,Wall clock,Store,2,3038,373
+ORD-11162,2025-11-28,Raipur,Fashion,Jacket,Store,1,1899,334
+ORD-11163,2025-11-29,Bengaluru,Fashion,T-shirt,Store,1,629,88
+ORD-11164,2025-11-29,Delhi,Beauty,Serum,Store,1,719,225
+ORD-11165,2025-11-29,Delhi,Books,Hardcover,Online,1,679,222
+ORD-11166,2025-11-29,Delhi,Books,Hardcover,Store,1,759,96
+ORD-11167,2025-11-29,Jaipur,Beauty,Serum,Store,1,679,177
+ORD-11168,2025-12-01,Bengaluru,Books,Paperback,Online,1,474,76
+ORD-11169,2025-12-01,Bengaluru,Fashion,Jacket,Online,4,7996,2494
+ORD-11170,2025-12-01,Delhi,Home & living,Wall clock,Store,1,1439,473
+ORD-11171,2025-12-01,Delhi,Sports,Football,Online,1,1299,245
+ORD-11172,2025-12-01,Delhi,Sports,Yoga mat,Online,4,3596,452
+ORD-11173,2025-12-01,Jaipur,Beauty,Serum,Store,2,1438,433
+ORD-11174,2025-12-01,Jaipur,Electronics,Smartwatch,Store,3,6882,1191
+ORD-11175,2025-12-01,Jaipur,Sports,Yoga mat,Online,1,999,234
+ORD-11176,2025-12-01,Mumbai,Beauty,Perfume,Online,2,2998,998
+ORD-11177,2025-12-02,Bengaluru,Electronics,Headphones,Store,2,3908,636
+ORD-11178,2025-12-02,Delhi,Fashion,Jacket,Online,3,5997,1860
+ORD-11179,2025-12-02,Delhi,Sports,Football,Store,2,2468,443
+ORD-11180,2025-12-03,Bengaluru,Electronics,Speaker,Store,1,1799,475
+ORD-11181,2025-12-03,Jaipur,Beauty,Perfume,Online,2,2698,477
+ORD-11182,2025-12-03,Jaipur,Books,Hardcover,Online,1,799,164
+ORD-11183,2025-12-03,Jaipur,Home & living,Curtains,Online,2,2518,304
+ORD-11184,2025-12-03,Pune,Home & living,Desk lamp,Online,1,1529,382
+ORD-11185,2025-12-03,Raipur,Beauty,Serum,Online,1,759,220
+ORD-11186,2025-12-03,Raipur,Home & living,Desk lamp,Online,4,5777,992
+ORD-11187,2025-12-04,Bengaluru,Home & living,Curtains,Online,1,1399,410
+ORD-11188,2025-12-04,Delhi,Fashion,T-shirt,Online,2,1258,237
+ORD-11189,2025-12-04,Jaipur,Books,Paperback,Online,1,449,67
+ORD-11190,2025-12-04,Jaipur,Electronics,Headphones,Online,1,2184,469
+ORD-11191,2025-12-04,Pune,Beauty,Serum,Store,2,1598,468
+ORD-11192,2025-12-04,Pune,Fashion,Jacket,Store,1,1799,223
+ORD-11193,2025-12-04,Pune,Home & living,Desk lamp,Online,3,4332,966
+ORD-11194,2025-12-04,Raipur,Home & living,Desk lamp,Online,1,1614,473
+ORD-11195,2025-12-05,Bengaluru,Beauty,Serum,Store,2,1438,431
+ORD-11196,2025-12-05,Delhi,Home & living,Curtains,Online,1,1189,219
+ORD-11197,2025-12-05,Jaipur,Fashion,T-shirt,Store,1,594,177
+ORD-11198,2025-12-05,Raipur,Electronics,Smartwatch,Store,1,2429,761
+ORD-11199,2025-12-05,Raipur,Home & living,Wall clock,Store,1,1359,165
+ORD-11200,2025-12-06,Bengaluru,Beauty,Perfume,Online,1,1424,419
+ORD-11201,2025-12-06,Bengaluru,Electronics,Headphones,Online,1,2299,485
+ORD-11202,2025-12-06,Jaipur,Beauty,Serum,Store,2,1598,427
+ORD-11203,2025-12-06,Mumbai,Electronics,Smartwatch,Store,3,7692,1578
+ORD-11204,2025-12-06,Mumbai,Home & living,Curtains,Store,1,1259,391
+ORD-11205,2025-12-06,Raipur,Electronics,Headphones,Store,1,2299,507
+ORD-11206,2025-12-07,Jaipur,Books,Paperback,Online,1,424,98
+ORD-11207,2025-12-07,Pune,Fashion,T-shirt,Store,3,1992,505
+ORD-11208,2025-12-07,Pune,Sports,Football,Online,3,3507,1177
+ORD-11209,2025-12-07,Raipur,Beauty,Serum,Store,3,2157,534
+ORD-11210,2025-12-08,Delhi,Beauty,Serum,Online,1,719,181
+ORD-11211,2025-12-08,Delhi,Books,Paperback,Store,1,499,101
+ORD-11212,2025-12-08,Delhi,Home & living,Wall clock,Online,2,3038,865
+ORD-11213,2025-12-08,Jaipur,Beauty,Serum,Store,2,1358,222
+ORD-11214,2025-12-08,Jaipur,Fashion,Jacket,Online,1,1699,354
+ORD-11215,2025-12-08,Jaipur,Home & living,Curtains,Store,1,1399,263
+ORD-11216,2025-12-08,Pune,Sports,Football,Online,1,1104,170
+ORD-11217,2025-12-08,Raipur,Home & living,Wall clock,Online,1,1359,218
+ORD-11218,2025-12-09,Bengaluru,Books,Paperback,Store,2,848,129
+ORD-11219,2025-12-09,Bengaluru,Electronics,Smartwatch,Store,2,5398,1691
+ORD-11220,2025-12-09,Jaipur,Home & living,Curtains,Store,2,2378,462
+ORD-11221,2025-12-09,Pune,Home & living,Desk lamp,Store,1,1614,459
+ORD-11222,2025-12-10,Delhi,Fashion,Jacket,Online,1,1699,401
+ORD-11223,2025-12-10,Jaipur,Books,Paperback,Store,2,848,204
+ORD-11224,2025-12-10,Jaipur,Fashion,Sneakers,Online,2,3398,971
+ORD-11225,2025-12-10,Jaipur,Home & living,Curtains,Store,2,2518,797
+ORD-11226,2025-12-10,Mumbai,Fashion,Jacket,Store,2,3998,558
+ORD-11227,2025-12-10,Mumbai,Fashion,T-shirt,Store,1,594,152
+ORD-11228,2025-12-10,Pune,Fashion,Jacket,Online,2,3598,845
+ORD-11229,2025-12-10,Raipur,Books,Hardcover,Online,1,799,248
+ORD-11230,2025-12-11,Bengaluru,Fashion,Jacket,Online,1,1799,349
+ORD-11231,2025-12-11,Bengaluru,Fashion,Jacket,Online,1,1799,495
+ORD-11232,2025-12-11,Delhi,Electronics,Headphones,Store,3,5862,1759
+ORD-11233,2025-12-11,Jaipur,Beauty,Perfume,Online,1,1424,357
+ORD-11234,2025-12-11,Mumbai,Books,Hardcover,Store,1,679,94
+ORD-11235,2025-12-11,Raipur,Sports,Football,Online,1,1234,404
+ORD-11236,2025-12-12,Jaipur,Books,Paperback,Online,1,424,87
+ORD-11237,2025-12-12,Jaipur,Sports,Football,Online,1,1234,299
+ORD-11238,2025-12-12,Mumbai,Electronics,Headphones,Store,2,4138,1287
+ORD-11239,2025-12-12,Mumbai,Home & living,Curtains,Online,1,1189,171
+ORD-11240,2025-12-12,Mumbai,Home & living,Wall clock,Online,1,1439,464
+ORD-11241,2025-12-12,Pune,Home & living,Wall clock,Online,2,3038,682
+ORD-11242,2025-12-12,Raipur,Books,Paperback,Store,1,474,116
+ORD-11243,2025-12-12,Raipur,Home & living,Desk lamp,Store,1,1529,234
+ORD-11244,2025-12-12,Raipur,Home & living,Wall clock,Online,1,1439,211
+ORD-11245,2025-12-13,Delhi,Beauty,Serum,Store,3,2397,697
+ORD-11246,2025-12-13,Delhi,Books,Paperback,Store,1,449,84
+ORD-11247,2025-12-13,Jaipur,Beauty,Perfume,Online,1,1424,426
+ORD-11248,2025-12-13,Raipur,Beauty,Serum,Store,2,1518,288
+ORD-11249,2025-12-14,Jaipur,Books,Paperback,Store,1,449,98
+ORD-11250,2025-12-14,Jaipur,Home & living,Curtains,Store,1,1189,182
+ORD-11251,2025-12-14,Jaipur,Home & living,Curtains,Store,1,1399,445
+ORD-11252,2025-12-14,Mumbai,Books,Hardcover,Store,2,1518,294
+ORD-11253,2025-12-14,Pune,Home & living,Desk lamp,Online,1,1529,471
+ORD-11254,2025-12-14,Pune,Sports,Yoga mat,Store,1,849,208
+ORD-11255,2025-12-15,Pune,Electronics,Speaker,Store,1,1799,575
+ORD-11256,2025-12-16,Delhi,Beauty,Perfume,Online,3,4272,564
+ORD-11257,2025-12-16,Delhi,Electronics,Headphones,Store,1,2299,395
+ORD-11258,2025-12-16,Raipur,Fashion,T-shirt,Online,1,699,191
+ORD-11259,2025-12-18,Delhi,Sports,Football,Store,3,3702,1198
+ORD-11260,2025-12-18,Jaipur,Books,Hardcover,Online,4,2717,816
+ORD-11261,2025-12-18,Jaipur,Electronics,Speaker,Store,1,1699,246
+ORD-11262,2025-12-18,Pune,Fashion,T-shirt,Store,1,664,212
+ORD-11263,2025-12-18,Raipur,Beauty,Serum,Store,1,679,213
+ORD-11264,2025-12-19,Bengaluru,Electronics,Smartwatch,Online,1,2699,867
+ORD-11265,2025-12-19,Jaipur,Beauty,Serum,Online,1,679,198
+ORD-11266,2025-12-19,Jaipur,Fashion,Jacket,Online,2,3998,958
+ORD-11267,2025-12-19,Jaipur,Fashion,T-shirt,Store,1,594,175
+ORD-11268,2025-12-19,Pune,Beauty,Perfume,Online,1,1274,234
+ORD-11269,2025-12-20,Bengaluru,Home & living,Curtains,Online,2,2518,820
+ORD-11270,2025-12-20,Bengaluru,Sports,Football,Online,3,3312,740
+ORD-11271,2025-12-20,Jaipur,Home & living,Desk lamp,Online,1,1614,492
+ORD-11272,2025-12-20,Mumbai,Home & living,Wall clock,Store,1,1439,454
+ORD-11273,2025-12-21,Bengaluru,Electronics,Speaker,Store,1,1999,427
+ORD-11274,2025-12-21,Delhi,Electronics,Headphones,Store,1,2299,564
+ORD-11275,2025-12-21,Jaipur,Beauty,Serum,Store,1,759,151
+ORD-11276,2025-12-21,Jaipur,Books,Hardcover,Store,1,719,192
+ORD-11277,2025-12-21,Mumbai,Beauty,Perfume,Store,1,1424,409
+ORD-11278,2025-12-21,Mumbai,Fashion,Sneakers,Store,1,1444,314
+ORD-11279,2025-12-21,Pune,Fashion,Jacket,Store,1,1999,487
+ORD-11280,2025-12-22,Delhi,Fashion,Sneakers,Online,1,1529,298
+ORD-11281,2025-12-22,Jaipur,Books,Paperback,Store,2,948,149
+ORD-11282,2025-12-22,Jaipur,Sports,Football,Store,2,2468,338
+ORD-11283,2025-12-22,Mumbai,Books,Paperback,Online,2,948,248
+ORD-11284,2025-12-22,Mumbai,Electronics,Smartwatch,Store,1,2294,473
+ORD-11285,2025-12-23,Delhi,Beauty,Perfume,Online,3,4047,1157
+ORD-11286,2025-12-23,Jaipur,Fashion,T-shirt,Store,1,664,132
+ORD-11287,2025-12-23,Mumbai,Beauty,Serum,Online,1,759,243
+ORD-11288,2025-12-23,Mumbai,Beauty,Serum,Online,2,1598,385
+ORD-11289,2025-12-23,Mumbai,Electronics,Headphones,Online,2,4598,1388
+ORD-11290,2025-12-23,Raipur,Electronics,Smartwatch,Store,3,6882,1795
+ORD-11291,2025-12-24,Bengaluru,Beauty,Perfume,Online,1,1424,180
+ORD-11292,2025-12-24,Bengaluru,Sports,Yoga mat,Online,1,899,173
+ORD-11293,2025-12-24,Delhi,Beauty,Perfume,Store,3,4047,854
+ORD-11294,2025-12-24,Delhi,Fashion,T-shirt,Store,1,699,131
+ORD-11295,2025-12-24,Jaipur,Books,Hardcover,Online,1,719,130
+ORD-11296,2025-12-24,Jaipur,Sports,Football,Online,3,3897,1141
+ORD-11297,2025-12-24,Mumbai,Home & living,Wall clock,Store,1,1359,401
+ORD-11298,2025-12-24,Pune,Electronics,Smartwatch,Store,1,2294,535
+ORD-11299,2025-12-24,Raipur,Sports,Football,Online,1,1104,237
+ORD-11300,2025-12-26,Delhi,Electronics,Smartwatch,Online,1,2294,683
+ORD-11301,2025-12-26,Delhi,Home & living,Desk lamp,Store,1,1444,464
+ORD-11302,2025-12-26,Delhi,Home & living,Desk lamp,Store,2,2888,633
+ORD-11303,2025-12-26,Pune,Home & living,Wall clock,Store,1,1359,410
+ORD-11304,2025-12-27,Delhi,Beauty,Perfume,Store,1,1424,301
+ORD-11305,2025-12-27,Delhi,Sports,Yoga mat,Store,2,1698,401
+ORD-11306,2025-12-27,Mumbai,Books,Paperback,Online,1,424,57
+ORD-11307,2025-12-27,Pune,Fashion,T-shirt,Store,1,629,147
+ORD-11308,2025-12-28,Bengaluru,Home & living,Desk lamp,Store,2,3398,429
+ORD-11309,2025-12-28,Jaipur,Books,Hardcover,Online,1,719,190
+ORD-11310,2025-12-28,Jaipur,Electronics,Headphones,Store,1,2299,530
+ORD-11311,2025-12-28,Pune,Books,Hardcover,Online,1,679,203
+ORD-11312,2025-12-28,Pune,Books,Paperback,Online,1,474,145
+ORD-11313,2025-12-28,Raipur,Sports,Football,Store,1,1234,327
+ORD-11314,2025-12-29,Jaipur,Fashion,Jacket,Online,2,3998,1207
+ORD-11315,2025-12-29,Pune,Fashion,Jacket,Store,1,1799,471
+ORD-11316,2025-12-30,Delhi,Books,Hardcover,Online,1,759,199
+ORD-11317,2025-12-30,Jaipur,Home & living,Desk lamp,Online,2,2888,662
+ORD-11318,2025-12-30,Jaipur,Sports,Football,Store,1,1299,176
+ORD-11319,2025-12-30,Mumbai,Fashion,Jacket,Online,1,1899,558
+ORD-11320,2025-12-30,Mumbai,Sports,Football,Store,1,1169,259
+ORD-11321,2025-12-30,Pune,Electronics,Speaker,Store,1,1999,527
+ORD-11322,2025-12-31,Mumbai,Books,Hardcover,Online,1,799,219
